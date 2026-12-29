@@ -80,31 +80,36 @@
           {
             "cells": [
               "Usage per month",
-              "100"
+              "100",
+              "500"
             ]
           },
           {
             "cells": [
               "Saved shortlists",
-              "20"
+              "20",
+              "100"
             ]
           },
           {
             "cells": [
               "Cost scenarios",
+              "20",
               "20"
             ]
           },
           {
             "cells": [
               "Watched models",
-              "30"
+              "30",
+              "100"
             ]
           },
           {
             "cells": [
               "Seats",
-              "1"
+              "1",
+              "5"
             ]
           }
         ],

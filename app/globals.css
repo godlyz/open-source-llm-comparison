@@ -1,16 +1,6 @@
 @import "tailwindcss";
 @import "./frame-theme.css";
 
-/* This site's stylesheet. It is the site's own file: its engineer writes the
-   look here (the :root colour, font, radius and motion values, the base
-   styles, anything else). The geometry is the platform's: app/frame.css
-   (imported first, by app/layout.tsx and components/Layout.tsx) sets the
-   page's lines, the spacing and type scale and the control sizes, and the
-   line above adds its names beside Tailwind's own (p-group, gap-related,
-   text-2, max-w-content; app/frame-theme.css lists them). The block below names Tailwind colour and
-   radius utilities after the site's CSS variables (bg-accent → var(--accent),
-   rounded-control → var(--radius-control), …); a variable the site does not
-   define paints nothing. Rename, extend or delete it as the design needs. */
 @theme inline {
   --color-background: var(--background);
   --color-surface: var(--surface);
@@ -42,4 +32,752 @@
 
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
 }
+
+/* ---------------------------------------------------------------------------
+   Open Source LLM Comparison: a checked ledger on a sage workbench.
+   One primary (forest green), one accent for dates and money (ochre), and the
+   sage ground every surface steps from. Geometry stays the kit's (frame.css).
+   --------------------------------------------------------------------------- */
+:root {
+  --background: #e7eee6;
+  --surface: #f9fbf8;
+  --surface-alt: #dfe8dd;
+  --surface-deep: #cfdbcd;
+  --text: #14201a;
+  --text-muted: #4a5a50;
+  --line: #b9c9b8;
+
+  --accent: #1c5e3c;
+  --accent-ink: #164f33;
+  --accent-soft: #d4e4d6;
+  --accent-line: #1c5e3c;
+  --on-accent: #ffffff;
+
+  --secondary: #8a5a00;
+  --secondary-ink: #7a4f00;
+  --secondary-soft: #f1e6cf;
+  --secondary-line: #c9a25a;
+
+  --ok: #1c5e3c;
+  --ok-ink: #164f33;
+  --ok-soft: #d4e4d6;
+  --ok-line: #1c5e3c;
+  --warn: #8a5a00;
+  --warn-ink: #7a4f00;
+  --warn-soft: #f1e6cf;
+  --warn-line: #c9a25a;
+  --bad: #a02c2c;
+  --bad-ink: #8c2424;
+  --bad-soft: #f3dcdc;
+  --bad-line: #a02c2c;
+
+  --radius: 10px;
+  --radius-control: 10px;
+  --radius-bar: 2px;
+
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
+  --font-heading: "Red Hat Display", "IBM Plex Sans", system-ui, sans-serif;
+
+  --motion-fast: 160ms;
+  --motion: 280ms;
+  --motion-ease: ease-out;
+  --motion-distance: 6px;
+}
+
+html {
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font-body);
+  text-wrap: pretty;
+}
+
+body {
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  color: var(--text);
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 2px;
+}
+a:hover {
+  color: var(--accent-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+/* One primary button: flat forest fill, 48px, sentence-case verb. */
+.lc-btn,
+.ss-closing-action .lc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: var(--accent);
+  color: var(--on-accent);
+  font: 600 16px/1.2 var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background var(--motion-fast) var(--motion-ease), transform var(--motion-fast) var(--motion-ease);
+}
+.lc-btn:hover {
+  background: var(--accent-ink);
+  color: var(--on-accent);
+}
+.lc-btn:active {
+  background: #124430;
+  transform: translateY(1px);
+}
+.lc-btn[aria-disabled="true"],
+.lc-btn:disabled {
+  background: var(--accent);
+  color: var(--on-accent);
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+.lc-btn[aria-busy="true"] {
+  cursor: progress;
+}
+
+/* A secondary control: surface fill with a green edge. */
+.lc-btn--secondary {
+  background: var(--surface);
+  color: var(--accent);
+  box-shadow: inset 0 0 0 2px var(--accent-line);
+}
+.lc-btn--secondary:hover {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+.lc-btn--secondary:active {
+  background: var(--surface-deep);
+}
+
+/* A quiet link action: underlined text, 24px tall target. */
+.lc-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.lc-link:hover {
+  color: var(--accent-ink);
+}
+
+/* Fields: a visible edge, the design's own select arrow, tabular figures. */
+.lc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.lc-field > label,
+.lc-field > .lc-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+.lc-field > small,
+.lc-field > output {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.lc-field > output {
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+  font-weight: 600;
+}
+.lc-input,
+.lc-select,
+.lc-textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 2px solid var(--accent-line);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--text);
+  font: 16px/1.4 var(--font-body);
+  font-variant-numeric: tabular-nums;
+}
+.lc-textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+.lc-input:hover,
+.lc-select:hover,
+.lc-textarea:hover {
+  border-color: var(--accent-ink);
+  background: #ffffff;
+}
+.lc-input:focus-visible,
+.lc-select:focus-visible,
+.lc-textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+  background: #ffffff;
+}
+.lc-input::placeholder,
+.lc-textarea::placeholder {
+  color: #5d6b62;
+}
+.lc-input[aria-invalid="true"],
+.lc-textarea[aria-invalid="true"] {
+  border-color: var(--bad);
+}
+.lc-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 42px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'><path d='M3 6l5 5 5-5' fill='none' stroke='%231c5e3c' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  cursor: pointer;
+}
+.lc-range {
+  width: 100%;
+  height: 28px;
+  margin: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+.lc-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: var(--radius-bar);
+  background: var(--surface-deep);
+}
+.lc-range::-moz-range-track {
+  height: 6px;
+  border-radius: var(--radius-bar);
+  background: var(--surface-deep);
+}
+.lc-range::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  margin-top: -8px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.lc-range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.lc-range:hover::-webkit-slider-thumb,
+.lc-range:focus-visible::-webkit-slider-thumb {
+  background: var(--accent-ink);
+  outline: 3px solid var(--accent-soft);
+}
+.lc-range:hover::-moz-range-thumb,
+.lc-range:focus-visible::-moz-range-thumb {
+  background: var(--accent-ink);
+  outline: 3px solid var(--accent-soft);
+}
+.lc-range:focus-visible {
+  outline: none;
+}
+
+/* The signature: the memory bar, drawn beside the parameter count. */
+.lc-mem {
+  display: inline-grid;
+  grid-template-columns: 72px auto;
+  align-items: center;
+  gap: 10px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.lc-bar-track {
+  position: relative;
+  height: 10px;
+  border-radius: var(--radius-bar);
+  background: var(--surface-deep);
+  overflow: hidden;
+}
+.lc-bar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--pct, 0%);
+  border-radius: var(--radius-bar);
+  background: var(--accent);
+  transition: width var(--motion) var(--motion-ease);
+}
+.lc-bar-fill[data-over="true"] {
+  background: var(--secondary);
+}
+
+/* The date stamp: ochre, only for checked dates and amounts. */
+.lc-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--secondary-ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.lc-date::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background: var(--accent);
+  clip-path: polygon(0 55%, 35% 45%, 55% 70%, 100% 5%, 100% 35%, 55% 100%, 35% 100%, 0 80%);
+}
+.lc-amount {
+  color: var(--secondary-ink);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+/* Panels: a surface is its fill one tone lighter, no border, no shadow. */
+.lc-panel {
+  padding: 24px;
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.lc-panel--alt {
+  background: var(--surface-alt);
+}
+
+/* The ledger table (home tool). */
+.lc-table-wrap { overflow-x: auto;
+  max-width: 100%;
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+.lc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.lc-table th,
+.lc-table td {
+  padding: 14px 16px;
+  text-align: left;
+  vertical-align: middle;
+}
+.lc-table thead th {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--surface-alt);
+  white-space: nowrap;
+}
+.lc-table tbody tr {
+  border-top: 1px solid var(--line);
+  transition: opacity var(--motion) var(--motion-ease);
+  animation: lc-row-in var(--motion) var(--motion-ease) both;
+}
+.lc-table tbody tr:hover {
+  background: #f1f6ef;
+}
+.lc-table td:first-child {
+  font-weight: 600;
+}
+.lc-table .num {
+  text-align: right;
+}
+.lc-table th.num {
+  text-align: right;
+}
+.lc-table a {
+  font-size: 14px;
+}
+@keyframes lc-row-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+/* Phone: labelled row cards, no horizontal table. */
+.lc-rows {
+  display: grid;
+  gap: 12px;
+}
+.lc-row {
+  padding: 16px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  animation: lc-row-in var(--motion) var(--motion-ease) both;
+}
+.lc-row-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.lc-row-head strong {
+  font-family: var(--font-heading);
+  font-size: 18px;
+}
+.lc-row dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 12px;
+  font-variant-numeric: tabular-nums;
+}
+.lc-row dt {
+  color: var(--text-muted);
+}
+.lc-row dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+}
+@media (min-width: 760px) {
+  .lc-rows { display: none; }
+}
+@media (max-width: 759px) {
+  .lc-table-wrap { display: none; }
+}
+
+/* Result figures: a number rises into place when its moment's data-state is set. */
+.lc-figure {
+  display: grid;
+  gap: 4px;
+  animation: lc-rise var(--motion) var(--motion-ease) both;
+}
+.lc-figure b {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+.lc-figure span {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+@keyframes lc-rise {
+  from { opacity: 0; transform: translateY(var(--motion-distance)); }
+  to { opacity: 1; transform: none; }
+}
+
+.lc-brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 700 17px/1.2 var(--font-display); }
+.lc-brand-mark { flex: none; border-radius: 6px; }
+.lc-brand-name { text-wrap: balance; }
+.lc-phone-menu nav a:hover { background: var(--surface); }
+.lc-phone-menu > :last-child { margin-top: 8px; padding: 0 12px; }
+.lc-footer-brand p { margin: 10px 0 0; font-size: 15px; color: var(--text-muted); max-width: 34ch; }
+.lc-footer-title { color: var(--text-muted); font-family: var(--font-body); font-weight: 600; letter-spacing: 0; }
+.lc-source { display: inline-block; margin-left: 8px; font-size: 14px; color: var(--accent); text-decoration: underline; white-space: nowrap; }
+@media (max-width: 420px) { .lc-header-row { gap: 10px; min-height: 56px; } .lc-brand-name { font-size: 15px; max-width: 9ch; } }
+/* Chrome: header bar and footer from the same tokens. */
+.lc-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--background);
+  border-bottom: 1px solid var(--line);
+}
+.lc-header-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 64px;
+}
+.lc-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.lc-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-control);
+  color: var(--text);
+  font-weight: 500;
+  text-decoration: none;
+}
+.lc-nav a:hover {
+  background: var(--surface-alt);
+  color: var(--accent-ink);
+}
+.lc-nav a[aria-current="page"] {
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 600;
+}
+.lc-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+.lc-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 14px;
+  border: 2px solid var(--accent-line);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--accent);
+  font: 600 15px/1 var(--font-body);
+  cursor: pointer;
+}
+.lc-menu-btn:hover {
+  background: var(--accent-soft);
+}
+.lc-menu-btn:active {
+  background: var(--surface-deep);
+}
+.lc-phone-menu {
+  display: none;
+  padding: 8px 0 16px;
+  border-top: 1px solid var(--line);
+}
+.lc-phone-menu[data-open="true"] {
+  display: block;
+}
+.lc-phone-menu nav {
+  display: grid;
+  gap: 4px;
+}
+.lc-phone-menu nav a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 12px;
+  border-radius: var(--radius-control);
+  color: var(--text);
+  font-weight: 500;
+  text-decoration: none;
+}
+.lc-phone-menu nav a[aria-current="page"] {
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 600;
+}
+@media (max-width: 860px) {
+  .lc-header .lc-nav { display: none; }
+  .lc-menu-btn { display: inline-flex; }
+}
+
+/* Footer: grouped links, spaced words, the note in small print. */
+.lc-footer {
+  margin-top: 64px;
+  padding: 48px 0 32px;
+  background: var(--surface-alt);
+}
+.lc-footer-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 2fr) repeat(auto-fit, minmax(150px, 1fr));
+  gap: 32px;
+}
+.lc-footer h2,
+.lc-footer h3 {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+.lc-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.lc-footer li a {
+  display: inline-block;
+  padding: 2px 0;
+  color: var(--text);
+  font-size: 15px;
+  text-decoration: none;
+}
+.lc-footer li a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.lc-footer-note {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.lc-footer-note p + p {
+  margin-top: 6px;
+}
+.lc-footer-note a {
+  color: var(--text);
+  text-decoration: underline;
+}
+.lc-footer-grid > * { min-width: 0; }
+@media (max-width: 760px) {
+  .lc-footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; }
+  .lc-footer-brand { grid-column: 1 / -1; }
+  .lc-footer-group { overflow-wrap: anywhere; }
+}
+
+/* Site-wide pieces on the kit's own names. */
+.ss-cards > * {
+  padding: 22px;
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.ss-cards h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+.ss-cards p {
+  color: var(--text);
+  margin: 0;
+}
+.ss-point-title {
+  font-family: var(--font-heading);
+  font-size: 17px;
+}
+.ss-faq-item summary {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+.ss-plan {
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 28px;
+}
+.ss-plan[data-featured] {
+  background: #ffffff;
+  box-shadow: inset 0 0 0 3px var(--accent);
+}
+.ss-plan-periods label {
+  border-radius: var(--radius-control);
+}
+.ss-plan-amount {
+  font-family: var(--font-heading);
+  font-variant-numeric: tabular-nums;
+}
+.ss-plan-period {
+  color: var(--text-muted);
+}
+
+/* The comparison table the pricing page carries. */
+.lc-compare {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.lc-compare th,
+.lc-compare td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.lc-compare thead th {
+  font-family: var(--font-heading);
+  background: var(--surface-alt);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Pages ---------- */
+.lc-tool-title { font-size: clamp(26px, 3vw, 36px); margin: 0 0 16px; }
+.lc-ledger { display: grid; gap: 16px; }
+.lc-ledger-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: end; }
+.lc-ledger-count { grid-column: 1 / -1; margin: 0; font-size: 15px; color: var(--text-muted); }
+.lc-ledger-count b { color: var(--accent); font-variant-numeric: tabular-nums; }
+.lc-cell-note { display: block; font-size: 13px; color: var(--text-muted); font-weight: 400; }
+.lc-source { display: inline-block; margin-left: 10px; font-size: 14px; }
+.lc-empty { color: var(--text-muted); padding: 24px 16px; }
+.lc-row-line { display: contents; }
+.lc-row dd .lc-mem { font-size: 14px; }
+@media (min-width: 900px) { .lc-ledger-controls { grid-template-columns: 2fr 1fr 1fr auto; } .lc-ledger-count { grid-column: auto; padding-bottom: 12px; } }
+.lc-prose { max-width: 78ch; }
+.lc-prose > p, .lc-prose li > div > p { margin: 0 0 14px; }
+.lc-lede { font-size: 19px; line-height: 1.5; }
+.lc-points { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 16px; }
+.lc-points > li { padding: 18px 20px; border-radius: var(--radius); background: var(--surface); }
+.lc-points > li > strong { display: block; font-family: var(--font-heading); font-size: 18px; margin-bottom: 4px; }
+.lc-faq { display: grid; gap: 12px; max-width: 78ch; margin-top: 16px; }
+.lc-faq details { padding: 16px 20px; border-radius: var(--radius); background: var(--surface); }
+.lc-faq summary { cursor: pointer; font-weight: 600; min-height: 24px; }
+.lc-faq details[open] summary { margin-bottom: 8px; }
+.lc-closing { display: grid; gap: 16px; justify-items: start; max-width: 78ch; }
+.lc-closing p { margin: 0; }
+.lc-band { background: var(--surface-alt); }
+.lc-calc { display: grid; gap: 24px; padding: 24px; border-radius: var(--radius); background: var(--surface); }
+.lc-calc-fields { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.lc-calc-result { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 20px; border-radius: var(--radius); background: var(--accent); color: var(--on-accent); min-height: 96px; }
+.lc-calc-result .lc-figure b { color: var(--on-accent); font-size: 30px; }
+.lc-calc-result .lc-figure span { color: #dcebdd; }
+.lc-figure--ochre b { color: #f1d9a3; }
+.lc-calc-table { max-width: 78ch; }
+.lc-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+.lc-contact form { display: grid; gap: 16px; }
+.lc-status { margin: 0; font-weight: 600; min-height: 24px; }
+.lc-legal { max-width: 78ch; }
+.lc-legal h2 { margin-top: 40px; font-size: 24px; }
+.lc-legal ul { padding-left: 22px; display: grid; gap: 8px; }
+.lc-list { display: grid; gap: 14px; margin: 16px 0 0; padding: 0; list-style: none; }
+.lc-list > li { padding: 16px 20px; border-radius: var(--radius); background: var(--surface); }
+.lc-list strong { display: block; margin-bottom: 2px; }
+@media (max-width: 759px) {
+  .lc-calc-fields, .lc-calc-result, .lc-contact { grid-template-columns: 1fr; }
+  .lc-calc-result { grid-template-columns: 1fr 1fr; }
+}
+.lc-ledger .lc-input::placeholder { color: #5d6b62; }
+
+/* Calculator chips (scale usage) and quiet tool links. */
+.lc-chip {
+  appearance: none; border: 1.5px solid var(--line); background: var(--surface);
+  color: var(--text); font: inherit; font-size: 14px; font-weight: 600; padding: 6px 14px;
+  border-radius: 999px; min-height: 36px; cursor: pointer; margin-left: 8px !important;
+}
+.lc-chip:hover { border-color: var(--accent); color: var(--accent); }
+.lc-chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.lc-chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+:where(.ss-tool, .lc-calc, .ss-section) :where(p, li, dd, td) a:not(.lc-source):not(.ss-btn) {
+  color: var(--accent); text-decoration: underline; text-underline-offset: 3px; font-weight: 600;
+}
+.ss-scroll { max-width: 100%; }
+.ss-scroll > .lc-table { min-width: 560px; }
+@media (max-width: 759px) { .ss-scroll > .lc-table { min-width: 560px; } }

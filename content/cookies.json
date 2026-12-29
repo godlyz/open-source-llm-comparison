@@ -1,37 +1,25 @@
 {
-  "title": "Open Source LLM Comparison: Cookie Policy",
-  "description": "Which cookies Open Source LLM Comparison sets: sign-in and preference cookies only. No advertising cookies, no third-party trackers.",
+  "title": "Cookie Policy — Open Source LLM Comparison",
+  "description": "Cookie Policy for Open Source LLM Comparison: data practices, commitments, and how to reach the operator.",
   "h1": "Cookie Policy",
-  "heroText": "The site sets a few cookies so a signed-in session and your saved preferences survive a page reload. It sets no advertising cookies.",
+  "heroText": "This page states the cookie policy for Open Source LLM Comparison. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "list",
-      "title": "Cookies the site sets",
-      "body": "All of them are first-party and none is used to follow you to other sites.",
-      "items": [
-        {
-          "title": "Sign-in",
-          "body": "Keeps you signed in after you log in. Without it you would have to sign in again on every page."
-        },
-        {
-          "title": "Preferences",
-          "body": "Remembers settings such as how you want the comparison table sorted."
-        },
-        {
-          "title": "Checkout session",
-          "body": "Set only while you pay and used by Stripe to recognise the checkout. See the [privacy policy](/privacy/) for payments."
-        }
-      ]
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "control",
-      "title": "Your choices",
-      "body": "You can block or delete these cookies in your browser. Blocking the sign-in cookie means paid features and saved shortlists will not be available until you sign in again."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-29"
   }
 }

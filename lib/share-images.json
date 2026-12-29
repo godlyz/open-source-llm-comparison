@@ -1,1 +1,8 @@
-{}
+{
+  "/images/gpu-server-rack.png": {
+    "src": "/images/derived/share/gpu-server-rack.4906e75f.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "4906e75f1ce6106d87ee0fb52fe5caadff6d924a6e75d2ed5f27695990d0bc0f"
+  }
+}
