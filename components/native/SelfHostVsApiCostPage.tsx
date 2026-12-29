@@ -72,7 +72,7 @@ export default function SelfHostVsApiCostPage({ config, content, currentPath, la
                 <div className="lc-closing">
                   <p className="lc-prose"><Inline text={sec.body} /></p>
                   {ctas.filter((c) => c.href.startsWith("/#")).map((c) => <a key={c.href} className="lc-btn lc-btn-primary" href={c.href}>{c.label}</a>)}
-                  {ctas.filter((c) => !c.href.startsWith("/#")).map((c) => <Link key={c.href} className="lc-btn" href={c.href}>{c.label}</Link>)}
+                  {ctas.filter((c) => !c.href.startsWith("/#")).map((c) => <Link key={c.href} className="lc-btn ss-primary" href={c.href}>{c.label}</Link>)}
                 </div>
               </Section>
             );

@@ -196,7 +196,7 @@ export default function HomePage() {
       </a>
       <SiteHeader currentPath="/" language="en" />
       <main id="main">
-        <section className="ss-section ss-section--tool" aria-labelledby="ledger-title">
+        <section className="ss-section ss-section--tool" id="comparison-table" aria-labelledby="ledger-title">
           <div className="ss-container">
             <h1 id="ledger-title" className="lc-tool-title">
               {content.h1}
@@ -208,18 +208,18 @@ export default function HomePage() {
           <Section key={s.id} s={s} />
         ))}
         {faq.length ? (
-          <section className="ss-section" aria-labelledby="faq-title">
+          <section className="ss-section" id="faq" aria-labelledby="faq-title">
             <div className="ss-container">
               <h2 id="faq-title">Questions</h2>
               <Faq items={faq} />
             </div>
           </section>
         ) : null}
-        <section className="ss-section ss-band" aria-labelledby="closing-title">
+        <section className="ss-section ss-band" id="closing" aria-labelledby="closing-title">
           <div className="ss-container lc-closing">
             <h2 id="closing-title">{closing?.title ?? "Back to the ledger"}</h2>
             {closing?.body ? paragraphs(closing.body) : null}
-            <Link className="lc-btn" href="#ledger-title" data-shipsite-cta="">
+            <Link className="lc-btn ss-primary" href="#ledger-title" data-shipsite-cta="">
               {cta?.label ?? "Filter the table"}
             </Link>
           </div>

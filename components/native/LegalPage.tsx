@@ -16,7 +16,7 @@ export function LegalPage({ content, toolHref = "/" }: { content: PageContent; t
       </header>
       <div className="lc-prose">
         {content.sections.map((s) => (
-          <section key={s.id} className="ss-section lc-section" aria-labelledby={`s-${s.id}`}>
+          <section key={s.id} id={s.id} className="ss-section lc-section" aria-labelledby={`s-${s.id}`}>
             <h2 id={`s-${s.id}`}>{s.title}</h2>
             <Inline text={s.body} />
             {(s.items ?? []).length ? (

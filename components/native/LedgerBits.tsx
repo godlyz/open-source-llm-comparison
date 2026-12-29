@@ -81,7 +81,7 @@ export function LedgerBits({ section, level = 2, className = "" }: { section: Co
   const labelInRows = !!t?.rows?.[0] && (t?.columns?.length ?? 0) >= 2 && (t.rows[0].cells?.length ?? 0) > (t.columns?.length ?? 0) - 0;
   const head: string[] = labelInRows ? ["", ...(t?.columns ?? [])] : (t?.columns ?? []);
   return (
-    <section className={`lc-copy ${className}`} aria-labelledby={section.id ? `${section.id}-h` : undefined}>
+    <section id={section.id} className={`lc-copy ${className}`} aria-labelledby={section.id ? `${section.id}-h` : undefined}>
       {section.title ? <H id={section.id ? `${section.id}-h` : undefined}>{section.title}</H> : null}
       {section.body ? paragraphs(section.body) : null}
       {section.items?.length ? (

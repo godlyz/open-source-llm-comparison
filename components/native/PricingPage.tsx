@@ -2,6 +2,9 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import type { SiteConfig } from "@/lib/site-config";
+type Language = string;
 import { uiStringsFor } from "@/lib/ui-strings";
 import { Inline } from "./LedgerBits";
 import type { PageContent, PageSection } from "@/lib/content";
@@ -37,7 +40,7 @@ function PlanCard({ plan, yearly }: { plan: (typeof PLANS)[number]; yearly: bool
   );
 }
 
-export default function PricingPage({ content }: { content: PageContent }) {
+export default function PricingPage({ content, config, currentPath = "/pricing/", language = "en" }: { content: PageContent; config: SiteConfig; currentPath?: string; language?: string }) {
   const [yearly, setYearly] = useState(false);
   const secs = content.sections ?? [];
   const plansCopy = secs.find((s) => s.id === "plans");
@@ -46,7 +49,10 @@ export default function PricingPage({ content }: { content: PageContent }) {
   const columns = compare?.table?.columns ?? [];
   const rows = compare?.table?.rows ?? [];
   return (
-    <div className="lc-page lc-pricing">
+    <>
+    <a className="ss-skip" href="#main">Skip to content</a>
+    <SiteHeader config={config} currentPath={currentPath} language={language} />
+    <main id="main" className="lc-page lc-pricing">
       <header className="lc-page-head">
         <h1>{content.h1}</h1>
         <p className="lc-lede"><Inline text={content.heroText} /></p>
@@ -72,7 +78,7 @@ export default function PricingPage({ content }: { content: PageContent }) {
       </section>
 
       {compare ? (
-        <section className="ss-section lc-section" aria-labelledby="compare-h">
+        <section className="ss-section lc-section" id="compare" aria-labelledby="compare-h">
           <div className="lc-section-head">
             <h2 id="compare-h">{compare.title}</h2>
             <p><Inline text={compare.body} /></p>
@@ -90,21 +96,23 @@ export default function PricingPage({ content }: { content: PageContent }) {
       ) : null}
 
       {rest.map((s) => (
-        <section key={s.id} className="ss-section lc-section" aria-labelledby={`s-${s.id}`}>
+        <section key={s.id} id={s.id} className="ss-section lc-section" aria-labelledby={`s-${s.id}`}>
           <h2 id={`s-${s.id}`}>{s.title}</h2>
           <Inline text={s.body} />
           {(s.items ?? []).length ? <ul className="lc-points">{(s.items ?? []).map((it) => <li key={it.title}><strong>{it.title}</strong> — <Inline text={it.body} /></li>)}</ul> : null}
         </section>
       ))}
 
-      <section className="ss-section lc-section lc-faq" aria-labelledby="faq-h">
+      <section className="ss-section lc-section lc-faq" id="faq" aria-labelledby="faq-h">
         <h2 id="faq-h">{t.faqTitle}</h2>
         {(content.faq ?? []).map((f) => (
           <details className="ss-faq-item" key={f.question}><summary>{f.question}</summary><p><Inline text={f.answer} /></p></details>
         ))}
       </section>
 
-      <p className="lc-closing"><Link href="/">{t.backToTable}</Link></p>
-    </div>
+      <p className="lc-closing"><Link className="lc-btn lc-btn-primary" href="/#model-table">{t.backToTable}</Link></p>
+    </main>
+    <SiteFooter config={config} />
+    </>
   );
 }

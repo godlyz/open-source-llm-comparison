@@ -8,38 +8,6 @@
       "label": "Compare paid plans",
       "href": "/pricing/#plans",
       "primary": true
-    },
-    {
-      "label": "Subscribe to Pro monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
-    },
-    {
-      "label": "Subscribe to Pro yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro_yearly",
-      "provider": "stripe"
-    },
-    {
-      "label": "Subscribe to Team monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "team",
-      "provider": "stripe"
-    },
-    {
-      "label": "Subscribe to Team yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "team_yearly",
-      "provider": "stripe"
     }
   ],
   "sections": [

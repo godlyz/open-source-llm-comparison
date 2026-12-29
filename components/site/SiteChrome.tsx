@@ -5,7 +5,6 @@ import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { siteConfig as config, type SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { AccountArea } from "@/components/AccountArea";
 
 const t = uiStringsFor("en");
 
@@ -47,7 +46,6 @@ export function SiteHeader({ config: _cfg, currentPath, language }: { config?: S
           ))}
         </nav>
         <div className="lc-header-actions">
-          <AccountArea pricingHref="/pricing/" />
           <button
             type="button"
             className="lc-menu-btn"
@@ -74,7 +72,6 @@ export function SiteHeader({ config: _cfg, currentPath, language }: { config?: S
             </Link>
           ))}
         </nav>
-        <AccountArea layout="list" pricingHref="/pricing/" />
       </div>
     </header>
   );
