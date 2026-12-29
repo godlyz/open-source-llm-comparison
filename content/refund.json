@@ -1,0 +1,33 @@
+{
+  "title": "Open Source LLM Comparison: Refund Policy",
+  "description": "Refunds on Open Source LLM Comparison Pro and Team plans: which payments are given back, how to request one through the contact form, and how cancelling works.",
+  "h1": "Refund Policy",
+  "heroText": "Plans are billed monthly or yearly and can be cancelled at any time. This page says when a payment is given back.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "when",
+      "title": "When a payment is refunded",
+      "body": "Two kinds of charge are returned in full to the original card.",
+      "items": [
+        {
+          "title": "A duplicate charge",
+          "body": "Two payments for the same plan covering the same period."
+        },
+        {
+          "title": "A renewal after cancelling",
+          "body": "A renewal that went through although the plan had already been cancelled before the renewal date."
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "title": "How to request one",
+      "body": "Write through the [contact form](/contact/) with the plan name, the amount and the charge date. Refunds are returned by Stripe. Cancelling is separate: cancel from your account page and the plan runs to the end of the period you paid for, as the [terms](/terms/) say."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

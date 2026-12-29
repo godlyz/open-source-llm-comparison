@@ -1,0 +1,2358 @@
+{
+ "collection": "models",
+ "observedAt": "2026-12-29T19:11:57.989Z",
+ "recordCount": 217,
+ "records": [
+  {
+   "name": "GPT-1",
+   "fields": {
+    "release-date": "Jun 11, 2018",
+    "developer": "OpenAI",
+    "parameters": "0.117B",
+    "corpus-size": "Unknown",
+    "training-cost": "1 petaFLOP-day",
+    "license": "MIT",
+    "architecture": "decoder-only transformer",
+    "notes": "First GPT model; trained for 30 days on 8 P600 GPUs"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "BERT",
+   "fields": {
+    "release-date": "Oct 2018",
+    "developer": "Google",
+    "parameters": "0.340B",
+    "corpus-size": "3.3B words",
+    "training-cost": "9 petaFLOP-days",
+    "license": "Apache 2.0",
+    "architecture": "encoder-only",
+    "notes": "An early and influential language model; not built to be prompted or generative; training took 4 days on 64 TPUv2 chips"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "XLNet",
+   "fields": {
+    "release-date": "Jun 2019",
+    "developer": "Google",
+    "parameters": "0.340B",
+    "corpus-size": "33B words",
+    "training-cost": "330 petaFLOP-days",
+    "license": "Apache 2.0",
+    "notes": "An alternative to BERT; designed as encoder-only; trained on 512 TPU v3 chips for 5.5 days",
+    "release-date-b": "Jun 2019",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "0.340B [ 12 ]",
+    "license-c": "{{cite web|work=GitHub|title=xlnet|url=https://github.com/zihangdai/xlnet/|access-date=2 January 2024|archive-date=2 January 2024|archive-url=https://web.archive.org/web/20240102191842/https://github.com/zihangdai/xlnet/|url-status=live}}</ref>\"]}'> Apache 2.0 [ 13 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-2",
+   "fields": {
+    "release-date": "Feb 2019",
+    "developer": "OpenAI",
+    "parameters": "1.5B",
+    "corpus-size": "40GB (~10B tokens)",
+    "training-cost": "28 petaFLOP-days",
+    "license": "MIT",
+    "notes": "Trained on 32 TPUv3 chips for 1 week",
+    "release-date-b": "Feb 2019",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1.5B [ 15 ]",
+    "license-c": "{{cite web|work=GitHub|title=gpt-2|url=https://github.com/openai/gpt-2|access-date=13 March 2023|archive-date=11 March 2023|archive-url=https://web.archive.org/web/20230311154936/https://github.com/openai/gpt-2|url-status=live}}</ref>\"]}'> MIT [ 19 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-3",
+   "fields": {
+    "release-date": "May 2020",
+    "developer": "OpenAI",
+    "parameters": "175B",
+    "corpus-size": "300B tokens",
+    "training-cost": "3640 petaFLOP-days",
+    "license": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Qwen",
+   "fields": {
+    "weights": "open-weight, publicly available for download"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Large_language_model"
+  },
+  {
+   "name": "DeepSeek",
+   "fields": {
+    "weights": "open-weight, publicly available for download"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Large_language_model"
+  },
+  {
+   "name": "GPT-Neo",
+   "fields": {
+    "release-date-b": "Mar 2021",
+    "developer": "EleutherAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "2.7B [ 23 ]",
+    "corpus-size": "825 GiB [ 24 ]",
+    "training-cost": "Unknown",
+    "license-c": "\"]}'> MIT [ 25 ]",
+    "notes": "{{cite web |work=VentureBeat |last=Iyer |first=Abhishek |title=GPT-3's free alternative GPT-Neo is something to be excited about |date=15 May 2021 |url=https://venturebeat.com/ai/gpt-3s-free-alternative-gpt-neo-is-something-to-be-excited-about/ |access-date=13 March 2023 |archive-date=9 March 2023 |"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "HyperCLOVA",
+   "fields": {
+    "release-date-b": "May 2021 [ 26 ]",
+    "developer": "Naver",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "204B [ 27 ] 82B [ 28 ]",
+    "corpus-size": "560B Tokens [ 27 ]",
+    "training-cost": "Unknown",
+    "license-c": "Unreleased",
+    "notes": "\"}},\"i\":0}}]}'> Its technical report says the model is the \"first discovery on near 100B-scale non-English LM\" by \"constructing a large Korean-centric corpus of 560B tokens.\" [ 28 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-J",
+   "fields": {
+    "release-date-b": "Jun 2021",
+    "developer": "EleutherAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "6B [ 29 ]",
+    "corpus-size": "825 GiB [ 24 ]",
+    "training-cost": "200 [ 30 ]",
+    "license-c": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Megatron-Turing NLG",
+   "fields": {
+    "release-date-b": "Oct 2021 [ 31 ]",
+    "developer": "Microsoft and Nvidia",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "530B [ 32 ]",
+    "corpus-size": "338.6B tokens [ 32 ]",
+    "training-cost": "38000 [ 33 ]",
+    "license-c": "Unreleased",
+    "notes": "{{Citation |last1=Rajbhandari |first1=Samyam |title=DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale |date=21 July 2022 |arxiv=2201.05596 |last2=Li |first2=Conglong |last3=Yao |first3=Zhewei |last4=Zhang |first4=Minjia |last5=Aminabadi |first5=Reza"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Ernie 3.0 Titan",
+   "fields": {
+    "release-date-b": "Dec 2021",
+    "developer": "Baidu",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "260B [ 34 ]",
+    "corpus-size": "4TB",
+    "training-cost": "Unknown",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude [ 35 ]",
+   "fields": {
+    "release-date-b": "Dec 2021",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "52B [ 36 ]",
+    "corpus-size": "400B tokens [ 36 ]",
+    "training-cost": "Unknown",
+    "license-c": "{{cite arXiv |last1=Bai |first1=Yuntao |last2=Kadavath |first2=Saurav |last3=Kundu |first3=Sandipan |last4=Askell |first4=Amanda |last5=Kernion |first5=Jackson |last6=Jones |first6=Andy |last7=Chen |first7=Anna |last8=Goldie |first8=Anna |last9=Mirhoseini |first9=Azalia |last10=McKinnon |first10=Cam"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GLaM (Generalist Language Model)",
+   "fields": {
+    "release-date-b": "Dec 2021",
+    "developer": "Google",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1162B [ 38 ]",
+    "corpus-size": "1.6T tokens [ 38 ]",
+    "training-cost": "5600 [ 38 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gopher",
+   "fields": {
+    "release-date-b": "Dec 2021",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "280B [ 39 ]",
+    "corpus-size": "300B tokens [ 40 ]",
+    "training-cost": "5833 [ 41 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "LaMDA (Language Models for Dialog Applications)",
+   "fields": {
+    "release-date-b": "Jan 2022",
+    "developer": "Google",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "137B [ 42 ]",
+    "corpus-size": "1.56T words, [ 42 ] 168B tokens [ 40 ]",
+    "training-cost": "4110 [ 43 ]",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-NeoX",
+   "fields": {
+    "release-date-b": "Feb 2022",
+    "developer": "EleutherAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "20B [ 44 ]",
+    "corpus-size": "825 GiB [ 24 ]",
+    "training-cost": "740 [ 30 ]",
+    "license-c": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Chinchilla scaling",
+   "fields": {
+    "release-date-b": "Mar 2022",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "70B [ 45 ]",
+    "corpus-size": "1.4T tokens [ 45 ] [ 40 ]",
+    "training-cost": "6805 [ 41 ]",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "PaLM (Pathways Language Model)",
+   "fields": {
+    "release-date-b": "Apr 2022",
+    "developer": "Google",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "540B [ 46 ]",
+    "corpus-size": "768B tokens [ 45 ]",
+    "training-cost": "29,250 [ 41 ]",
+    "license-c": "\"}},\"i\":0}}]}'> Trained for ~60 days on ~6000 TPU v4 chips. [ 41 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "OPT (Open Pretrained Transformer)",
+   "fields": {
+    "release-date-b": "May 2022",
+    "developer": "Meta",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "175B [ 47 ]",
+    "corpus-size": "180B tokens [ 48 ]",
+    "training-cost": "310 [ 30 ]",
+    "license-c": "Non-commercial research",
+    "notes": "{{Cite web |title=metaseq/projects/OPT/chronicles at main · facebookresearch/metaseq |url=https://github.com/facebookresearch/metaseq/tree/main/projects/OPT/chronicles |access-date=18 October 2024 |website=GitHub |archive-url=https://web.archive.org/web/20240124035658/https://github.com/facebookrese"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "YaLM 100B",
+   "fields": {
+    "release-date-b": "Jun 2022",
+    "developer": "Yandex",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "100B [ 50 ]",
+    "corpus-size": "1.7TB [ 50 ]",
+    "training-cost": "Unknown",
+    "license-c": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Minerva",
+   "fields": {
+    "release-date-b": "Jun 2022",
+    "developer": "Google",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "540B [ 51 ]",
+    "corpus-size": "38.5B tokens from webpages filtered for math content and from arXiv [ 51 ]",
+    "training-cost": "Proprietary",
+    "license-c": "{{cite web |title=Minerva: Solving Quantitative Reasoning Problems with Language Models |url=https://ai.googleblog.com/2022/06/minerva-solving-quantitative-reasoning.html |website=ai.googleblog.com |date=30 June 2022 |access-date=20 March 2023 |archive-url=https://web.archive.org/web/20230320084249/"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "BLOOM",
+   "fields": {
+    "release-date-b": "Jul 2022",
+    "developer": "Large collaboration led by Hugging Face",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "175B [ 53 ]",
+    "corpus-size": "350B tokens (1.6TB) [ 54 ]",
+    "training-cost": "Responsible AI"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Galactica",
+   "fields": {
+    "release-date-b": "Nov 2022",
+    "developer": "Meta",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "120B",
+    "corpus-size": "106B tokens [ 55 ]",
+    "training-cost": "CC-BY-NC-4.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "AlexaTM (Teacher Models)",
+   "fields": {
+    "release-date-b": "Nov 2022",
+    "developer": "Amazon",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "20B [ 56 ]",
+    "corpus-size": "1.3T [ 57 ]",
+    "training-cost": "{{cite web |title=AlexaTM 20B is now available in Amazon SageMaker JumpStart {{!}} AWS Machine Learning Blog |url=https://aws.amazon.com/blogs/machine-learning/alexatm-20b-is-now-available-in-amazon-sagemaker-jumpstart/ |website=aws.amazon.com |access-date=13 March 2023 |date=17 November 2022 |archi"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Llama",
+   "fields": {
+    "release-date-b": "Feb 2023",
+    "developer": "Meta AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "65B [ 59 ]",
+    "corpus-size": "1.4T [ 59 ]",
+    "training-cost": "6300 [ 60 ]",
+    "license-c": "Non-commercial research",
+    "notes": "Facebook's license and distribution scheme restricted access to approved researchers, but the model weights were leaked and became widely available."
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Stanford Alpaca",
+   "fields": {
+    "release-date-b": "Mar 13, 2023",
+    "developer": "Stanford University",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "7B [ 61 ]",
+    "corpus-size": "52K demonstrations",
+    "training-cost": "< US$100",
+    "license-c": "Non-commercial",
+    "notes": "Fine-tuned from LLaMA 7B on instruction-following demonstrations generated using OpenAI's text-davinci-003."
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-4",
+   "fields": {
+    "release-date-b": "Mar 2023",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Unknown",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Cerebras-GPT",
+   "fields": {
+    "release-date-b": "Mar 2023",
+    "developer": "Cerebras",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "13B [ 62 ]",
+    "training-cost": "270 [ 30 ]",
+    "license-c": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Falcon",
+   "fields": {
+    "release-date-b": "Mar 2023",
+    "developer": "Technology Innovation Institute",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "40B [ 63 ]",
+    "corpus-size": "1T tokens, from RefinedWeb (filtered web text corpus) [ 64 ] plus some \"curated corpora\". [ 65 ]",
+    "training-cost": "2800 [ 60 ]",
+    "license-c": "[https://www.businesswire.com/news/home/20230531005608/en/UAE's-Falcon-40B-World's-Top-Ranked-AI-Model-from-Technology-Innovation-Institute-is-Now-Royalty-Free UAE's Falcon 40B, World's Top-Ranked AI Model from Technology Innovation Institute, is Now Royalty-Free] {{Webarchive|url=https://web.archiv"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "BloombergGPT",
+   "fields": {
+    "release-date-b": "Mar 2023",
+    "developer": "Bloomberg L.P.",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "50B",
+    "corpus-size": "363B tokens from Bloomberg's proprietary data sources, plus 345B tokens from general purpose datasets [ 67 ]",
+    "training-cost": "Unknown",
+    "license-c": "Unreleased",
+    "notes": "\"}},\"i\":0}}]}'> Designed for financial tasks. [ 67 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "PanGu-Σ",
+   "fields": {
+    "release-date-b": "Mar 2023",
+    "developer": "Huawei",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1085B",
+    "corpus-size": "329B tokens [ 68 ]",
+    "training-cost": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "OpenAssistant [ 69 ]",
+   "fields": {
+    "release-date-b": "Mar 2023",
+    "developer": "LAION",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "17B",
+    "corpus-size": "1.5T tokens",
+    "training-cost": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Vicuna",
+   "fields": {
+    "release-date-b": "Mar 2023",
+    "developer": "LMSYS",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "13B",
+    "corpus-size": "70K conversations [ 70 ]",
+    "training-cost": "US$300",
+    "license-c": "Non-commercial",
+    "notes": "Fine-tuned from LLaMA on user-shared conversations collected from ShareGPT."
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Jurassic-2 [ 71 ] [ 72 ]",
+   "fields": {
+    "release-date-b": "Mar 2023",
+    "developer": "AI21 Labs",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Unknown",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "PaLM 2 (Pathways Language Model 2)",
+   "fields": {
+    "release-date-b": "May 2023",
+    "developer": "Google",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "340B [ 73 ]",
+    "corpus-size": "3.6T tokens [ 73 ]",
+    "training-cost": "85,000 [ 60 ]",
+    "license-c": "{{Cite web|url=https://blog.google/technology/ai/google-palm-2-ai-large-language-model/|title=Introducing PaLM 2|date=10 May 2023|website=Google|access-date=18 May 2023|archive-date=18 May 2023|archive-url=https://web.archive.org/web/20230518213209/https://blog.google/technology/ai/google-palm-2-ai-"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "YandexGPT",
+   "fields": {
+    "release-date-b": "May 17, 2023",
+    "developer": "Yandex",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Unknown"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Phi-1",
+   "fields": {
+    "release-date-b": "Jun 21, 2023",
+    "developer": "Microsoft",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1.3B [ 75 ]",
+    "corpus-size": "7B tokens [ 75 ]",
+    "training-cost": "Unknown",
+    "license-c": "MIT",
+    "notes": "\"}},\"i\":0}}]}'> Trained for 4 days on 8 A100s. [ 75 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Llama 2",
+   "fields": {
+    "release-date-b": "Jul 2023",
+    "developer": "Meta AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "70B [ 76 ]",
+    "corpus-size": "2T tokens [ 76 ]",
+    "training-cost": "21,000",
+    "license-c": "Llama 2",
+    "notes": "{{Cite web |title=llama/MODEL_CARD.md at main · meta-llama/llama |url=https://github.com/meta-llama/llama/blob/main/MODEL_CARD.md |access-date=28 May 2024 |website=GitHub |archive-date=28 May 2024 |archive-url=https://web.archive.org/web/20240528090541/https://github.com/meta-llama/llama/blob/main/M"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude 2",
+   "fields": {
+    "release-date-b": "Jul 2023",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Unknown",
+    "license-c": "Proprietary",
+    "notes": "{{cite web |title=Claude 2 |url=https://www.anthropic.com/index/claude-2 |website=anthropic.com |access-date=12 December 2023 |archive-date=15 December 2023 |archive-url=https://web.archive.org/web/20231215212208/https://www.anthropic.com/index/claude-2 |url-status=live }}</ref>\"}},\"i\":0}}]}'> Used"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Granite 13b",
+   "fields": {
+    "release-date-b": "Jul 2023",
+    "developer": "IBM",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "{{Cite web |last=Nirmal |first=Dinesh |date=7 September 2023 |title=Building AI for business: IBM's Granite foundation models |url=https://www.ibm.com/blog/building-ai-for-business-ibms-granite-foundation-models |access-date=11 August 2024 |website=IBM Blog |language=en-US |archive-date=22 July 2024"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Mistral 7B",
+   "fields": {
+    "release-date-b": "Sep 2023",
+    "developer": "Mistral AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "7.3B [ 80 ]",
+    "corpus-size": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "YandexGPT 2",
+   "fields": {
+    "release-date-b": "Sep 7, 2023",
+    "developer": "Yandex",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude 2.1",
+   "fields": {
+    "release-date-b": "Nov 2023",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "{{cite web |title=Introducing Claude 2.1 |url=https://www.anthropic.com/index/claude-2-1 |website=anthropic.com |access-date=12 December 2023 |archive-date=15 December 2023 |archive-url=https://web.archive.org/web/20231215201726/https://www.anthropic.com/index/claude-2-1 |url-status=live }}</ref>\"}}"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Grok-1 [ 82 ]",
+   "fields": {
+    "release-date-b": "Nov 2023",
+    "developer": "xAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "314B",
+    "corpus-size": "Apache 2.0",
+    "training-cost": "{{cite web |title=Grok-1 model card |url=https://x.ai/model-card/ |website=x.ai |access-date=12 December 2023 |archive-url=https://web.archive.org/web/20231211183908/https://x.ai/model-card/ |archive-date=11 December 2023 |url-status=live}}</ref>\"}},\"i\":0}}]}'> Used in the Grok chatbot. Grok 1 has a"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 1.0",
+   "fields": {
+    "release-date-b": "Dec 2023",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Proprietary",
+    "training-cost": "{{cite web |title=Gemini – Google DeepMind |url=https://deepmind.google/technologies/gemini/#capabilities |website=deepmind.google |access-date=12 December 2023 |archive-date=8 December 2023 |archive-url=https://web.archive.org/web/20231208015607/https://deepmind.google/technologies/gemini/#capabili"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Mixtral 8x7B",
+   "fields": {
+    "release-date-b": "Dec 2023",
+    "developer": "Mistral AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "46.7B",
+    "corpus-size": "Apache 2.0",
+    "training-cost": "{{cite web |last1=Franzen |first1=Carl |title=Mistral shocks AI community as latest open source model eclipses GPT-3.5 performance |url=https://venturebeat.com/ai/mistral-shocks-ai-community-as-latest-open-source-model-eclipses-gpt-3-5-performance/ |website=VentureBeat |access-date=12 December 2023"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "DeepSeek-LLM",
+   "fields": {
+    "release-date-b": "Nov 29, 2023",
+    "developer": "DeepSeek",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "67B",
+    "corpus-size": "2T tokens [ 87 ] : table 2",
+    "training-cost": "12,000",
+    "license-c": "DeepSeek",
+    "notes": "{{Pg|location=figure 5}}\"}},\"i\":0}}]}'> Trained on English and Chinese text. Used 10 24 training FLOPs for 67B model, 10 b FLOPs for 7B. [ 87 ] : figure 5"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Phi-2",
+   "fields": {
+    "release-date-b": "Dec 2023",
+    "developer": "Microsoft",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "2.7B",
+    "corpus-size": "1.4T tokens",
+    "training-cost": "419 [ 88 ]",
+    "license-c": "MIT",
+    "notes": "{{cite web |last1=Hughes |first1=Alyssa |title=Phi-2: The surprising power of small language models |url=https://www.microsoft.com/en-us/research/blog/phi-2-the-surprising-power-of-small-language-models/ |website=Microsoft Research |access-date=13 December 2023 |date=12 December 2023 |archive-date=1"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 1.5",
+   "fields": {
+    "release-date-b": "Feb 2024",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Unknown",
+    "license-c": "Proprietary",
+    "notes": "{{cite web |title=Our next-generation model: Gemini 1.5 |url=https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/#context-window |website=Google |access-date=16 February 2024 |date=15 February 2024 |quote=This means 1.5 Pro can process vast amounts of information in o"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini Ultra",
+   "fields": {
+    "release-date-b": "Feb 2024"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemma",
+   "fields": {
+    "release-date-b": "Feb 2024",
+    "developer": "7B",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "6T tokens",
+    "corpus-size": "{{cite web|url=https://ai.google.dev/gemma/terms|title=Gemma|via=GitHub|access-date=26 December 2024|archive-url=https://web.archive.org/web/20250105191125/https://ai.google.dev/gemma/terms|archive-date=5 January 2025|url-status=live}}</ref>\"]}'>Gemma Terms of Use [ 90 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "OLMo",
+   "fields": {
+    "release-date-b": "Feb 2024",
+    "developer": "Allen Institute for AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "7B [ 91 ]",
+    "corpus-size": "2T tokens [ 92 ]",
+    "training-cost": "Apache 2.0 [ d ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude 3",
+   "fields": {
+    "release-date-b": "Mar 2024",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Proprietary",
+    "license-c": "{{Cite web |title=Introducing the next generation of Claude |url=https://www.anthropic.com/news/claude-3-family |access-date=4 March 2024 |website=Anthropic |archive-date=4 March 2024 |archive-url=https://web.archive.org/web/20240304143650/https://www.anthropic.com/news/claude-3-family |url-status=l"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "DBRX",
+   "fields": {
+    "release-date-b": "Mar 2024",
+    "developer": "Databricks and Mosaic ML",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "136B",
+    "corpus-size": "12T tokens",
+    "training-cost": "{{cite web |title=Databricks Open Model License |url=https://www.databricks.com/legal/open-model-license |website=[[Databricks]] |access-date=6 August 2025 |date=27 March 2024 |archive-url=https://web.archive.org/web/20250825190747/https://www.databricks.com/legal/open-model-license |archive-date=25"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "YandexGPT 3 Pro",
+   "fields": {
+    "release-date-b": "Mar 28, 2024",
+    "developer": "Yandex",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Fugaku-LLM [ 96 ]",
+   "fields": {
+    "release-date-b": "May 2024",
+    "developer": "Fujitsu , Tokyo Institute of Technology , Tohoku University , RIKEN , etc.",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "13B",
+    "corpus-size": "380B tokens",
+    "training-cost": "{{cite web |title=Fugaku-LLM Terms of Use |url=https://huggingface.co/Fugaku-LLM/Fugaku-LLM-13B/blob/main/LICENSE |access-date=6 August 2025 |date=23 April 2024 |via=[[Hugging Face]] |archive-url=https://web.archive.org/web/20250907204947/https://huggingface.co/Fugaku-LLM/Fugaku-LLM-13B/blob/main/LI",
+    "license-c": "<ref>{{Cite web |title=Fugaku-LLM/Fugaku-LLM-13B · Hugging Face |url=https://huggingface.co/Fugaku-LLM/Fugaku-LLM-13B |access-date=17 May 2024 |website=huggingface.co |archive-date=17 May 2024 |archive-url=https://web.archive.org/web/20240517135225/https://huggingface.co/Fugaku-LLM/Fugaku-LLM-13B |u"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Chameleon",
+   "fields": {
+    "release-date-b": "May 2024",
+    "developer": "Meta AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "34B [ 99 ]",
+    "corpus-size": "4.4T",
+    "training-cost": "{{cite web |title=chameleon/LICENSE at e3b711ef63b0bb3a129cf0cf0918e36a32f26e2c · facebookresearch/chameleon |url=https://github.com/facebookresearch/chameleon/blob/e3b711ef63b0bb3a129cf0cf0918e36a32f26e2c/LICENSE |publisher=Meta Research |access-date=6 August 2025 |via=[[GitHub]] |archive-url=https"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Mixtral 8x22B [ 101 ]",
+   "fields": {
+    "release-date-b": "Apr 17, 2024",
+    "developer": "Mistral AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "141B",
+    "corpus-size": "Unknown",
+    "training-cost": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Phi-3",
+   "fields": {
+    "release-date-b": "Apr 23, 2024",
+    "developer": "Microsoft",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "14B [ 102 ]",
+    "corpus-size": "4.8T tokens [ 103 ]",
+    "training-cost": "MIT",
+    "license-c": "\"}},\"i\":0}}]}'> Marketed by Microsoft as a \"small language model\". [ 102 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Granite Code Models",
+   "fields": {
+    "release-date-b": "May 2024",
+    "developer": "IBM",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "YandexGPT 3 Lite",
+   "fields": {
+    "release-date-b": "May 28, 2024",
+    "developer": "Yandex",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Qwen2",
+   "fields": {
+    "release-date-b": "Jun 2024",
+    "developer": "Alibaba Cloud",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "72B [ 104 ]",
+    "corpus-size": "3T tokens",
+    "training-cost": "Various"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "DeepSeek-V2",
+   "fields": {
+    "release-date-b": "Jun 2024",
+    "developer": "DeepSeek",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "236B",
+    "corpus-size": "8.1T tokens",
+    "training-cost": "28,000",
+    "license-c": "DeepSeek",
+    "notes": "{{cite arXiv|last1=DeepSeek-AI |title=DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model |date=19 June 2024 |eprint=2405.04434 |last2=Liu |first2=Aixin |last3=Feng |first3=Bei |last4=Wang |first4=Bin |last5=Wang |first5=Bingxuan |last6=Liu |first6=Bo |last7=Zhao |firs"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Nemotron -4",
+   "fields": {
+    "release-date-b": "Jun 2024",
+    "developer": "Nvidia",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "340B",
+    "corpus-size": "9T tokens",
+    "training-cost": "200,000",
+    "license-c": "{{cite web |title=NVIDIA Open Models License |url=https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/ |website=[[Nvidia]] |access-date=6 August 2025 |date=16 June 2025}}</ref><ref>{{cite web |title=Trustworthy AI |url=https://www.nvidia.com/en-us/agreements/trustwo",
+    "notes": "{{Cite web |date=14 June 2024 |title=nvidia/Nemotron-4-340B-Base · Hugging Face |url=https://huggingface.co/nvidia/Nemotron-4-340B-Base |access-date=15 June 2024 |website=huggingface.co |archive-date=15 June 2024 |archive-url=https://web.archive.org/web/20240615010323/https://huggingface.co/nvidia/N"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude 3.5",
+   "fields": {
+    "release-date-b": "Jun 2024",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Unknown",
+    "license-c": "Proprietary",
+    "notes": "{{cite web |title=Introducing Claude 3.5 Sonnet |url=https://www.anthropic.com/news/claude-3-5-sonnet |website=Anthropic |access-date=8 August 2025 |archive-url=https://web.archive.org/web/20260715025135/https://www.anthropic.com/news/claude-3-5-sonnet |archive-date=15 July 2026 |url-status=live }}<"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Llama 3.1",
+   "fields": {
+    "release-date-b": "Jul 2024",
+    "developer": "Meta AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "405B",
+    "corpus-size": "15.6T tokens",
+    "training-cost": "440,000",
+    "license-c": "Llama 3",
+    "notes": "[https://ai.meta.com/research/publications/the-llama-3-herd-of-models/ \\\"The Llama 3 Herd of Models\\\" (July 23, 2024) Llama Team, AI @ Meta]</ref><ref>{{Cite web |title=llama-models/models/llama3_1/MODEL_CARD.md at main · meta-llama/llama-models |url=https://github.com/meta-llama/llama-models/blob/m"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Grok-2",
+   "fields": {
+    "release-date-b": "Aug 14, 2024",
+    "developer": "xAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Unknown",
+    "license-c": "{{cite web |title=LICENSE · xai-org/grok-2 at main |url=https://huggingface.co/xai-org/grok-2/blob/main/LICENSE |access-date=18 November 2025 |date=5 November 2025 |via=[[Hugging Face]] |archive-url=https://web.archive.org/web/20251205152603/https://huggingface.co/xai-org/grok-2/blob/main/LICENSE |a",
+    "notes": "{{cite web |last1=Weatherbed |first1=Jess |title=xAI's new Grok-2 chatbots bring AI image generation to X |url=https://www.theverge.com/2024/8/14/24220127/grok-ai-chatbot-beta-image-generation-x-xai-update |website=[[The Verge]] |access-date=18 November 2025 |date=14 August 2024 |archive-url=https:/"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "OpenAI o1",
+   "fields": {
+    "release-date-b": "Sep 12, 2024",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Proprietary",
+    "license-c": "{{cite web |title=Introducing OpenAI o1 |url=https://openai.com/o1/ |website=openai.com |access-date=8 August 2025 |archive-url=https://web.archive.org/web/20250208011107/https://openai.com/o1/ |archive-date=8 February 2025 |url-status=live}}</ref><ref>{{Cite web |last1=Paul |first1=Katie |last2=Ton"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Sarvam-1",
+   "fields": {
+    "release-date-b": "Oct 24, 2024",
+    "developer": "Sarvam AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "2B",
+    "corpus-size": "~2T tokens",
+    "training-cost": "Sarvam AI Research",
+    "license-c": "{{cite web |last1=Jindal |first1=Siddharth |title=Sarvam AI Launches Sarvam-1, Outperforms Gemma-2 and Llama-3.2 |url=https://analyticsindiamag.com/ai-news-updates/sarvam-ai-launches-sarvam-1-outperforms-gemma-2-and-llama-3-2/ |website=Analytics India Magazine |access-date=20 April 2026 |archive-url"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "YandexGPT 4 Lite and Pro",
+   "fields": {
+    "release-date-b": "Oct 24, 2024",
+    "developer": "Yandex",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Mistral Large",
+   "fields": {
+    "release-date-b": "Nov 2024",
+    "developer": "Mistral AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "123B",
+    "corpus-size": "Unknown",
+    "training-cost": "Mistral Research",
+    "license-c": "{{cite web |url=https://docs.mistral.ai/getting-started/models/models_overview/ |title=Models Overview |website=mistral.ai |access-date=3 March 2025 |archive-url=https://web.archive.org/web/20250409095851/https://docs.mistral.ai/getting-started/models/models_overview/ |archive-date=9 April 2025 |url"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Pixtral",
+   "fields": {
+    "release-date-b": "\"}},\"i\":0}}]}'> Multimodal. There is also a 12B version which is under Apache 2 license. [ 122 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "OLMo 2",
+   "fields": {
+    "release-date-b": "Nov 2024",
+    "developer": "Allen Institute for AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "32B [ 123 ] [ 124 ]",
+    "corpus-size": "6.6T tokens [ 124 ]",
+    "training-cost": "15,000 [ 124 ]",
+    "license-c": "Apache 2.0 [ d ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Phi-4",
+   "fields": {
+    "release-date-b": "Dec 12, 2024",
+    "developer": "Microsoft",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "14B [ 125 ]",
+    "corpus-size": "9.8T tokens",
+    "training-cost": "Unknown",
+    "license-c": "MIT",
+    "notes": "{{cite web|title=Introducing Phi-4: Microsoft's Newest Small Language Model Specializing in Complex Reasoning|url=https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-phi-4-microsoft%E2%80%99s-newest-small-language-model-specializing-in-comple/4357090|access-date=11 November 20"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "DeepSeek-V3",
+   "fields": {
+    "release-date-b": "Dec 2024",
+    "developer": "DeepSeek",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "671B",
+    "corpus-size": "14.8T tokens",
+    "training-cost": "56,000",
+    "license-c": "{{Citation |title=deepseek-ai/DeepSeek-V3 |date=26 December 2024 |url=https://github.com/deepseek-ai/DeepSeek-V3?tab=readme-ov-file |access-date=26 December 2024 |publisher=DeepSeek |archive-url=https://web.archive.org/web/20250327065113/https://github.com/deepseek-ai/DeepSeek-V3?tab=readme-ov-file"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Amazon Nova",
+   "fields": {
+    "release-date-b": "Dec 2024",
+    "developer": "Amazon",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size": "Unknown",
+    "training-cost": "Unknown",
+    "license-c": "Proprietary",
+    "notes": "{{Citation |title=Amazon Nova Micro, Lite, and Pro - AWS AI Service Cards3 |date=27 December 2024 |url=https://docs.aws.amazon.com/ai/responsible-ai/nova-micro-lite-pro/overview.html |access-date=27 December 2024 |publisher=Amazon |archive-url=https://web.archive.org/web/20250211044701/https://docs."
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "DeepSeek-R1",
+   "fields": {
+    "release-date-b": "Jan 20",
+    "developer": "DeepSeek",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "671B",
+    "corpus-size-e": "Unknown",
+    "license-c": "MIT"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Qwen2.5",
+   "fields": {
+    "release-date-b": "Jan 26",
+    "developer": "Alibaba",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "72B",
+    "corpus-size-e": "18T",
+    "license-c": "Various"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "MiniMax-Text-01",
+   "fields": {
+    "release-date-b": "Jan 14",
+    "developer": "Minimax",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "456B",
+    "corpus-size-e": "4.7T",
+    "license-c": "Minimax Model",
+    "notes": "[ citation needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 2.0",
+   "fields": {
+    "release-date-b": "Feb 5",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary",
+    "notes": "{{cite news |last1=Franzen |first1=Carl |title=Google launches Gemini 2.0 Pro, Flash-Lite and connects reasoning model Flash Thinking to YouTube, Maps and Search |url=https://venturebeat.com/ai/google-launches-gemini-2-0-pro-flash-lite-and-connects-reasoning-model-flash-thinking-to-youtube-maps-and-"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Grok 3",
+   "fields": {
+    "release-date-b": "Feb 19",
+    "developer": "xAI"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude 3.7",
+   "fields": {
+    "release-date-b": "Feb 24",
+    "developer": "Anthropic"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "YandexGPT 5 Lite Pretrain and Pro",
+   "fields": {
+    "release-date-b": "Feb 25",
+    "developer": "Yandex"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-4.5",
+   "fields": {
+    "release-date-b": "Feb 27",
+    "developer": "OpenAI"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 2.5",
+   "fields": {
+    "release-date-b": "Mar 25",
+    "developer": "Google DeepMind"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "YandexGPT 5 Lite Instruct",
+   "fields": {
+    "release-date-b": "Mar 31",
+    "developer": "Yandex"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Llama 4",
+   "fields": {
+    "release-date-b": "Apr 5",
+    "developer": "Meta AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "400B",
+    "corpus-size-e": "40T",
+    "license-c": "Llama 4"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "OpenAI o3 and o4-mini",
+   "fields": {
+    "release-date-b": "Apr 16",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Qwen3",
+   "fields": {
+    "release-date-b": "Apr 28",
+    "developer": "Alibaba Cloud",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "235B",
+    "corpus-size-e": "36T",
+    "license-c": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude 4",
+   "fields": {
+    "release-date-b": "May 22",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Sarvam-M",
+   "fields": {
+    "release-date-b": "May 23",
+    "developer": "Sarvam AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "24B",
+    "corpus-size-e": "Unknown",
+    "license-c": "Apache 2.0",
+    "notes": "{{Cite web |last=Yadav |first=Nandini |date=26 May 2025 |title=Indian AI startup launches Sarvam-M model: What is it, why is everyone talking about it |url=https://www.indiatoday.in/technology/features/story/indian-ai-startup-launches-sarvam-m-model-what-is-it-why-is-everyone-talking-about-it-273077"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Grok 4",
+   "fields": {
+    "release-date-b": "Jul 9",
+    "developer": "xAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Param-1",
+   "fields": {
+    "release-date-b": "Jul 21",
+    "developer": "BharatGen",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "2.9B",
+    "corpus-size-e": "5T",
+    "license-c": "Apache 2.0",
+    "notes": "[ citation needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GLM-4.5",
+   "fields": {
+    "release-date-b": "Jul 29",
+    "developer": "Z.ai",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "355B",
+    "corpus-size-e": "22T",
+    "license-c": "MIT"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-OSS",
+   "fields": {
+    "release-date-b": "Aug 5",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "117B",
+    "corpus-size-e": "Unknown",
+    "license-c": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude 4.1",
+   "fields": {
+    "release-date-b": "Aug 5",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-5",
+   "fields": {
+    "release-date-b": "Aug 7",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "DeepSeek-V3.1",
+   "fields": {
+    "release-date-b": "Aug 21",
+    "developer": "DeepSeek",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "671B",
+    "corpus-size-e": "15.639T",
+    "license-c": "MIT",
+    "notes": "[ citation needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "YandexGPT 5.1 Pro",
+   "fields": {
+    "release-date-b": "Aug 28",
+    "developer": "Yandex",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Apertus",
+   "fields": {
+    "release-date-b": "Sep 2",
+    "developer": "ETH Zurich , EPF Lausanne and CSCS",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "70B",
+    "corpus-size-e": "15T",
+    "license-c": "Apache 2.0",
+    "notes": "{{cite news |last1=Kirchner |first1=Malte |title=Apertus: Schweiz stellt erstes offenes und mehrsprachiges KI-Modell vor |url=https://www.heise.de/news/Apertus-Schweiz-stellt-erstes-offenes-und-mehrsprachiges-KI-Modell-vor-10629412.html |access-date=7 November 2025 |work=heise online |date=2 Septemb"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Sonnet 4.5",
+   "fields": {
+    "release-date-b": "Sep 29",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GLM-4.6",
+   "fields": {
+    "release-date-b": "Sep 30",
+    "developer": "Z.ai",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "357B",
+    "corpus-size-e": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Alice AI LLM 1.0",
+   "fields": {
+    "release-date-b": "Oct 28",
+    "developer": "Yandex",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 3",
+   "fields": {
+    "release-date-b": "Nov 18",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Olmo 3",
+   "fields": {
+    "release-date-b": "Nov 20",
+    "developer": "Allen Institute for AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "32B",
+    "corpus-size-e": "5.9T",
+    "license-c": "Apache 2.0 [ citation needed ]",
+    "notes": "[ citation needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Opus 4.5",
+   "fields": {
+    "release-date-b": "Nov 24",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "DeepSeek-V3.2",
+   "fields": {
+    "release-date-b": "Dec 1",
+    "developer": "DeepSeek",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "685B",
+    "corpus-size-e": "MIT",
+    "license-c": "{{cite web |last1=Binder |first1=Matt |title=DeepSeek v3.2: What it is, how it compares to ChatGPT, how to try it |url=https://mashable.com/article/deepseek-v3-2-models-released |website=[[Mashable]] |access-date=12 April 2026 |date=3 December 2025 |archive-url=https://web.archive.org/web/2026042110"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT 5.2",
+   "fields": {
+    "release-date-b": "Dec 11",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GLM-4.7",
+   "fields": {
+    "release-date-b": "Dec 22",
+    "developer": "Z.ai",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "355B",
+    "corpus-size-e": "Apache 2.0"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Qwen3-Max-Thinking",
+   "fields": {
+    "release-date-b": "Jan 26",
+    "developer": "Alibaba Cloud",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary",
+    "notes": "[ 135 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "K2 Think V2",
+   "fields": {
+    "release-date-b": "Jan 27",
+    "developer": "MBZUAI / Institute of Foundation Models</span>\"}]],\"parts\":[{\"template\":{\"target\":{\"wt\":\"abbr\",\"href\":\"./Template:Abbr\"},\"params\":{\"1\":{\"wt\":\"IFM\"},\"2\":{\"wt\":\"Institute of Foundation Models\"}},\"i\":0}}]}'>IFM",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "70B",
+    "corpus-size-e": "12T [ 136 ]",
+    "license-c": "Apache 2.0 [ citation needed ]",
+    "notes": "[ 137 ] [ 138 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Kimi K2.5",
+   "fields": {
+    "release-date-b": "Moonshot AI",
+    "developer": "1T",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "15T",
+    "corpus-size-e": "{{cite web |title=LICENSE · moonshotai/Kimi-K2.5 |url=https://huggingface.co/moonshotai/Kimi-K2.5/blob/70a8ad02d86dbb7459abd22b8a4feca294d2c993/LICENSE |via=[[Hugging Face]] |access-date=1 August 2026 |date=1 January 2026 |archive-url=https://web.archive.org/web/20260801191511/https://huggingface.co",
+    "license-c": "[ 140 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Step 3.5 Flash",
+   "fields": {
+    "release-date-b": "Feb 12",
+    "developer": "StepFun",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "196B",
+    "corpus-size-e": "Unknown",
+    "license-c": "Apache 2.0",
+    "notes": "[ 141 ] [ 142 ] [ 143 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "fields": {
+    "release-date-b": "Feb 5",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-5.3-Codex",
+   "fields": {
+    "release-date-b": "Feb 5",
+    "developer": "OpenAI"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GLM-5",
+   "fields": {
+    "release-date-b": "Feb 12",
+    "developer": "Z.ai",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "744B",
+    "corpus-size-e": "28.5T",
+    "license-c": "MIT",
+    "notes": "[ 144 ] [ 145 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Qwen3.5",
+   "fields": {
+    "release-date-b": "Feb 15",
+    "developer": "Alibaba Cloud",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "397B",
+    "corpus-size-e": "Unknown",
+    "license-c": "Apache 2.0",
+    "notes": "[ 146 ] [ 147 ] [ 148 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Qwen3.5-Plus",
+   "fields": {
+    "release-date-b": "Unknown",
+    "developer": "Proprietary",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 146 ] [ 147 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Sonnet 4.6",
+   "fields": {
+    "release-date-b": "Feb 17",
+    "developer": "Anthropic"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Param-2",
+   "fields": {
+    "release-date-b": "Feb 17",
+    "developer": "BharatGen",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "17B",
+    "corpus-size-e": "22T",
+    "license-c": "{{cite web |title=LICENSE · bharatgenai/Param2-17B-A2.4B-Thinking |url=https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking/blob/9c8cc097a1211f1f18d177ab99e73846ca549c38/LICENSE |via=[[Hugging Face]] |access-date=12 April 2026 |date=16 February 2026}}</ref>\"}},\"i\":0}}]}'>BharatGen Research [",
+    "notes": "[ 150 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Sarvam-105B",
+   "fields": {
+    "release-date-b": "Feb 18",
+    "developer": "Sarvam AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "105B",
+    "corpus-size-e": "12T",
+    "license-c": "Apache 2.0",
+    "notes": "[ 151 ] [ 152 ] [ 153 ] [ 154 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Sarvam-30B",
+   "fields": {
+    "release-date-b": "30B",
+    "developer": "16T"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-5.4",
+   "fields": {
+    "release-date-b": "Mar 5",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Mistral Small 4",
+   "fields": {
+    "release-date-b": "Mar 17",
+    "developer": "Mistral AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "119B",
+    "corpus-size-e": "Apache 2.0",
+    "license-c": "[ 155 ] [ 156 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "MiMo-V2-Pro",
+   "fields": {
+    "release-date-b": "Mar 18",
+    "developer": "Xiaomi",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1T",
+    "corpus-size-e": "Proprietary",
+    "license-c": "[ 157 ] [ 158 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Qwen3.6-Plus",
+   "fields": {
+    "release-date-b": "Apr 1",
+    "developer": "Alibaba Cloud",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "[ 159 ] [ 160 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemma 4",
+   "fields": {
+    "release-date-b": "Apr 2",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "31B",
+    "corpus-size-e": "Apache 2.0",
+    "license-c": "[ 161 ] [ 162 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GLM-5.1",
+   "fields": {
+    "release-date-b": "Apr 7",
+    "developer": "Z.ai",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "744B",
+    "corpus-size-e": "28.5T",
+    "license-c": "MIT",
+    "notes": "[ 145 ] [ 163 ] [ 164 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Muse Spark",
+   "fields": {
+    "release-date-b": "Apr 8",
+    "developer": "Meta",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary",
+    "notes": "[ 165 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Qwen3.6",
+   "fields": {
+    "release-date-b": "Apr 15",
+    "developer": "Alibaba Cloud",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "35B",
+    "corpus-size-e": "Apache 2.0",
+    "license-c": "[ 166 ] [ 167 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Opus 4.7",
+   "fields": {
+    "release-date-b": "Apr 16",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Kimi K2.6",
+   "fields": {
+    "release-date-b": "Apr 20",
+    "developer": "Moonshot AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1T",
+    "license-c": "[ 168 ] [ 169 ] [ 170 ] [ 171 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-5.5",
+   "fields": {
+    "release-date-b": "Apr 23",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Hy3 preview",
+   "fields": {
+    "release-date-b": "Apr 23",
+    "developer": "Tencent",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "295B",
+    "corpus-size-e": "{{cite web |title=LICENSE · Tencent-Hunyuan/Hy3-preview |url=https://github.com/Tencent-Hunyuan/Hy3-preview/blob/main/LICENSE |via=[[GitHub]] |access-date=8 September 2026 |archive-url=https://web.archive.org/web/20260909030226/https://github.com/Tencent-Hunyuan/Hy3-preview/blob/main/LICENSE |archiv",
+    "license-c": "[ 173 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "MiMo-V2.5-Pro",
+   "fields": {
+    "release-date-b": "Apr 27",
+    "developer": "Xiaomi",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1.02T",
+    "corpus-size-e": "48T",
+    "license-c": "MIT",
+    "notes": "[ 174 ] [ 175 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "MiMo-V2.5",
+   "fields": {
+    "release-date-b": "310B",
+    "developer": "27T",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 176 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Mistral Medium 3.5",
+   "fields": {
+    "release-date-b": "Apr 28",
+    "developer": "Mistral AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "128B",
+    "corpus-size-e": "Unknown",
+    "license-c": "{{cite web |title=LICENSE · mistralai/Mistral-Medium-3.5-128B |url=https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/32f566da413d9fde169ee1276a7551f4a2d660fb/LICENSE |via=[[Hugging Face]] |access-date=14 August 2026 |date=29 April 2026 |archive-url=https://web.archive.org/web/20260814212",
+    "notes": "[ 178 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Composer 2.5",
+   "fields": {
+    "release-date-b": "May 18",
+    "developer": "Cursor",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1T",
+    "corpus-size-e": "Proprietary",
+    "license-c": "[ 179 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 3.5 Flash",
+   "fields": {
+    "release-date-b": "May 19",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "[ 180 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Qwen3.7-Max",
+   "fields": {
+    "release-date-b": "May 20",
+    "developer": "Alibaba Cloud",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 181 ] [ 182 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Opus 4.8",
+   "fields": {
+    "release-date-b": "May 28",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 183 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Step 3.7 Flash",
+   "fields": {
+    "release-date-b": "May 29",
+    "developer": "StepFun",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "198B",
+    "corpus-size-e": "Apache 2.0",
+    "license-c": "[ 184 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "MiniMax-M3",
+   "fields": {
+    "release-date-b": "Jun 1",
+    "developer": "MiniMax",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "428B",
+    "corpus-size-e": "{{cite web |title=LICENSE · MiniMaxAI/MiniMax-M3 |url=https://huggingface.co/MiniMaxAI/MiniMax-M3/blob/3a41b311ffa5719cef48fed3974ccf2cc03733ea/LICENSE |access-date=19 July 2026 |date=12 June 2026 |via=[[Hugging Face]]}}</ref>\"}},\"i\":0}}]}'>MiniMax Community [ 185 ]",
+    "license-c": "[ 186 ] [ 187 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Nemotron 3 Ultra",
+   "fields": {
+    "release-date-b": "Jun 4",
+    "developer": "Nvidia",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "550B",
+    "corpus-size-e": "20T",
+    "license-c": "{{cite web |title=OpenMDW-1.1 |url=https://openmdw.ai/license/1-1/ |website=OpenMDW |access-date=19 July 2026 |archive-url=https://web.archive.org/web/20260720122752/https://openmdw.ai/license/1-1/ |archive-date=20 July 2026 |url-status=live}}</ref>\"}},\"i\":0}}]}'>OpenMDW 1.1 [ 188 ]",
+    "notes": "[ 189 ] [ 190 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Fable 5",
+   "fields": {
+    "release-date-b": "Jun 9",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary",
+    "notes": "[ 191 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Kimi K2.7 Code",
+   "fields": {
+    "release-date-b": "Jun 16",
+    "developer": "Moonshot AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1T",
+    "corpus-size-e": "{{cite web |title=LICENSE · moonshotai/Kimi-K2.7-Code |url=https://huggingface.co/moonshotai/Kimi-K2.7-Code/blob/da26fe4d239c5c9d14507f1f909894201f911ede/LICENSE |via=[[Hugging Face]] |access-date=1 August 2026 |date=11 June 2026 |archive-url=https://web.archive.org/web/20260801170902/https://huggin",
+    "license-c": "[ 193 ] [ 194 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GLM-5.2",
+   "fields": {
+    "release-date-b": "Jun 16",
+    "developer": "Z.ai",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "744B",
+    "corpus-size-e": "28.5T",
+    "license-c": "MIT",
+    "notes": "[ 195 ] [ 196 ] [ 197 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "LongCat-2.0",
+   "fields": {
+    "release-date-b": "Jun 30",
+    "developer": "Meituan",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1.6T",
+    "corpus-size-e": "35T",
+    "license-c": "[ 198 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Apertus 1.1",
+   "fields": {
+    "release-date-b": "Jun 22",
+    "developer": "ETH Zurich and EPF Lausanne",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "0.5B",
+    "corpus-size-e": "1.7T",
+    "license-c": "Apache 2.0",
+    "notes": "[ 199 ] [ 200 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Hy3",
+   "fields": {
+    "release-date-b": "Jul 6",
+    "developer": "Tencent",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "295B",
+    "corpus-size-e": "Unknown",
+    "license-c": "Apache 2.0",
+    "notes": "[ 201 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Grok 4.5",
+   "fields": {
+    "release-date-b": "Jul 8",
+    "developer": "SpaceXAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary",
+    "license-c": "[ 202 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "SWE-1.7",
+   "fields": {
+    "release-date-b": "Jul 8",
+    "developer": "Cognition AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 203 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Muse Spark 1.1",
+   "fields": {
+    "release-date-b": "Jul 9",
+    "developer": "Meta",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 204 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-5.6",
+   "fields": {
+    "release-date-b": "Jul 9",
+    "developer": "OpenAI"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Inkling",
+   "fields": {
+    "release-date-b": "Jul 15",
+    "developer": "Thinking Machines Lab",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "975B",
+    "corpus-size-e": "45T",
+    "license-c": "Apache 2.0",
+    "notes": "[ 205 ] [ 206 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Kimi K3",
+   "fields": {
+    "release-date-b": "Jul 16",
+    "developer": "Moonshot AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "2.8T",
+    "corpus-size-e": "Unknown",
+    "license-c": "{{cite web |last1=Franzen |first1=Carl |title=Kimi K3's full weights are here, but they're 'open' with a caveat: What enterprises should know |url=https://venturebeat.com/technology/kimi-k3s-full-weights-are-here-but-theyre-open-with-a-caveat-what-enterprises-should-know |website=[[VentureBeat]] |ac",
+    "notes": "[ 208 ] [ 209 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Qwen3.8",
+   "fields": {
+    "release-date-b": "Jul 19",
+    "developer": "Alibaba Cloud",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "2.4T",
+    "corpus-size-e": "Various",
+    "license-c": "[ 210 ] [ 211 ] [ 212 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 3.5 Flash Lite",
+   "fields": {
+    "release-date-b": "Jul 21",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary",
+    "license-c": "[ 213 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 3.6 Flash",
+   "fields": {
+    "release-date-b": "Jul 21",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 213 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Laguna S 2.1",
+   "fields": {
+    "release-date-b": "Jul 21",
+    "developer": "Poolside AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "118B",
+    "corpus-size-e": "\"}},\"i\":0}}]}'>OpenMDW 1.1 [ 188 ]",
+    "license-c": "[ 214 ] [ 215 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Motif 3",
+   "fields": {
+    "release-date-b": "Jul 21",
+    "developer": "Motif Technologies",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "314B",
+    "corpus-size-e": "12.5T",
+    "license-c": "MIT",
+    "notes": "[ 216 ] [ 217 ] [ 218 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Solar Open 2",
+   "fields": {
+    "release-date-b": "Jul 23",
+    "developer": "Upstage",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "250B",
+    "corpus-size-e": "12T",
+    "license-c": "Upstage Solar",
+    "notes": "[ 219 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Apertus 1.5",
+   "fields": {
+    "release-date-b": "Jul 24",
+    "developer": "ETH Zurich and EPF Lausanne",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "70B",
+    "corpus-size-e": "17T",
+    "license-c": "Apache 2.0",
+    "notes": "[ 220 ] [ 221 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Fugu-Ultra v1.1",
+   "fields": {
+    "release-date-b": "Jul 24",
+    "developer": "Sakana AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary",
+    "notes": "[ 222 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Opus 5",
+   "fields": {
+    "release-date-b": "Jul 24",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 223 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "A.X K2",
+   "fields": {
+    "release-date-b": "Jul 29",
+    "developer": "SK Telecom",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "688B",
+    "corpus-size-e": "8.2T",
+    "license-c": "Apache 2.0",
+    "notes": "[ 224 ] [ 225 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Inkling Small",
+   "fields": {
+    "release-date-b": "Jul 31",
+    "developer": "Thinking Machines Lab",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "276B",
+    "corpus-size-e": "Unknown",
+    "license-c": "[ 226 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "K-Exaone 2.0",
+   "fields": {
+    "release-date-b": "Jul 31",
+    "developer": "LG",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "750B",
+    "corpus-size-e": "[ 227 ] [ 228 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "DeepSeek-V4-Flash",
+   "fields": {
+    "release-date-b": "Jul 31",
+    "developer": "DeepSeek",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "284B",
+    "corpus-size-e": "32T",
+    "license-c": "MIT",
+    "notes": "[ 229 ] [ 230 ] [ 231 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Muse Glimmer",
+   "fields": {
+    "release-date-b": "Aug 10",
+    "developer": "Meta",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "30B",
+    "corpus-size-e": "Unknown",
+    "license-c": "Apache 2.0",
+    "notes": "[ 232 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 3.7 Flash",
+   "fields": {
+    "release-date-b": "Aug 13",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary",
+    "license-c": "[ 233 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "DeepSeek-V4-Pro",
+   "fields": {
+    "release-date-b": "Aug 13",
+    "developer": "DeepSeek",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1.6T",
+    "corpus-size-e": "32T",
+    "license-c": "MIT",
+    "notes": "[ 234 ] [ 230 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GLM-5.3",
+   "fields": {
+    "release-date-b": "Aug 14",
+    "developer": "Z.ai",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "744B",
+    "corpus-size-e": "30T",
+    "license-c": "Various"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GLM-5.3-flash",
+   "fields": {
+    "release-date-b": "Aug 28",
+    "developer": "320B",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "30T",
+    "corpus-size-e": "MIT"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Hy4 preview",
+   "fields": {
+    "release-date-b": "Tencent",
+    "developer": "770B",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Apache 2.0",
+    "license-c": "[ 235 ] [ 236 ] [ 237 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Mythos 5.1",
+   "fields": {
+    "release-date-b": "Sep 1",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary",
+    "license-c": "[ 238 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Fable 5.1",
+   "fields": {
+    "release-date-b": "Sep 1",
+    "developer": "Anthropic",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 238 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 3.8 Flash",
+   "fields": {
+    "release-date-b": "Sep 2",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 239 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-6 Astra",
+   "fields": {
+    "release-date-b": "Sep 3",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 240 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "K2 Horizon",
+   "fields": {
+    "release-date-b": "MBZUAI / IFM",
+    "developer": "375B [ 241 ]",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "20T",
+    "corpus-size-e": "Apache 2.0",
+    "license-c": "[ 242 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "DeepSeek-V4.1-Flash",
+   "fields": {
+    "release-date-b": "Sep 10",
+    "developer": "DeepSeek",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "552B",
+    "corpus-size-e": "45T",
+    "license-c": "MIT",
+    "notes": "[ 243 ] [ unreliable source? ] [ 244 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Grok 4.7",
+   "fields": {
+    "release-date-b": "Sep 21",
+    "developer": "SpaceXAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Unknown",
+    "license-c": "Proprietary",
+    "notes": "[ 245 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-6 Sol",
+   "fields": {
+    "release-date-b": "Sep 22",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 246 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "MiMo-V2.6-Pro",
+   "fields": {
+    "release-date-b": "Xiaomi",
+    "developer": "1.02T [ 247 ]",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "30T [ 247 ]",
+    "corpus-size-e": "MIT",
+    "license-c": "[ 248 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "MiMo-V2.6-Flash",
+   "fields": {
+    "release-date-b": "310B [ 247 ]",
+    "developer": "48T [ 247 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Opus 5.5",
+   "fields": {
+    "release-date-b": "Anthropic",
+    "developer": "Unknown",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary",
+    "license-c": "[ 249 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Claude Sonnet 5.5",
+   "fields": {
+    "release-date-b": "Sep 28",
+    "developer": "[ 250 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-6.1",
+   "fields": {
+    "release-date-b": "Sep 29",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 251 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 4 Argon",
+   "fields": {
+    "release-date-b": "Sep 30 [ f ]",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "[ 252 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Mistral Large 4 Preview",
+   "fields": {
+    "release-date-b": "Oct 7",
+    "developer": "Mistral AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1.05T",
+    "corpus-size-e": "Unknown",
+    "license-c": "[ 253 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Jais 3",
+   "fields": {
+    "release-date-b": "Oct 15",
+    "developer": "MBZUAI / Institute of Foundation Models</span>\"}]],\"parts\":[{\"template\":{\"target\":{\"wt\":\"abbr\",\"href\":\"./Template:Abbr\"},\"params\":{\"1\":{\"wt\":\"IFM\"},\"2\":{\"wt\":\"Institute of Foundation Models\"}},\"i\":0}}]}'>IFM , Inception42, Cerebras",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "375B",
+    "corpus-size-e": "Apache 2.0 [ citation needed ]",
+    "license-c": "[ 254 ] [ 255 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Kimi K3.1 Pro",
+   "fields": {
+    "release-date-b": "Oct 23",
+    "developer": "Moonshot AI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "2.8T",
+    "corpus-size-e": "Kimi-K3",
+    "license-c": "[ 256 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 4 Carbon",
+   "fields": {
+    "release-date-b": "Oct 28 [ citation needed ]",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary",
+    "license-c": "[ 257 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Agentaus 1",
+   "fields": {
+    "release-date-b": "Nov 12",
+    "developer": "Trellis Data",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Proprietary",
+    "corpus-size-e": "[ 258 ] [ 259 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-6.2",
+   "fields": {
+    "release-date-b": "Nov 17",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Gemini 4 Neon",
+   "fields": {
+    "release-date-b": "Nov 19",
+    "developer": "Google DeepMind",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Inkling 2 Mini",
+   "fields": {
+    "release-date-b": "Nov 20",
+    "developer": "Thinking Machines Lab",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "26.4B (3.4B active)",
+    "corpus-size-e": "Apache 2.0",
+    "license-c": "[ 260 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GLM-5.4",
+   "fields": {
+    "release-date-b": "Nov 23",
+    "developer": "Z.ai",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Various",
+    "license-c": "[ 261 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Ergo",
+   "fields": {
+    "release-date-b": "Dec 1",
+    "developer": "Amazon Web Services",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "1.1T",
+    "corpus-size-e": "Amazon Ergo Open-Weights License",
+    "license-c": "[ 262 ] [ 263 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "GPT-6.3",
+   "fields": {
+    "release-date-b": "Dec 11",
+    "developer": "OpenAI",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "Unknown",
+    "corpus-size-e": "Proprietary"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Muse Glimmer 1.5",
+   "fields": {
+    "release-date-b": "Dec 18",
+    "developer": "Meta",
+    "of-parameters-span-parts-template-target-wt-abbr-href-templa": "30B",
+    "corpus-size-e": "Apache 2.0",
+    "license-c": "[ 264 ] [ non-primary source needed ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_large_language_models"
+  },
+  {
+   "name": "Weights and biases",
+   "fields": {
+    "open-weights": "Released",
+    "open-source": "Released"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+  },
+  {
+   "name": "Training code",
+   "fields": {
+    "open-weights": "Not shared",
+    "open-source": "Fully shared"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+  },
+  {
+   "name": "Intermediate checkpoints",
+   "fields": {
+    "open-weights": "Withheld",
+    "open-source": "Optional, but desirable"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+  },
+  {
+   "name": "Training dataset",
+   "fields": {
+    "open-weights": "Not shared or disclosed",
+    "open-source": "Released where legally permitted"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+  },
+  {
+   "name": "Training-data composition",
+   "fields": {
+    "open-weights": "Partially disclosed or undisclosed",
+    "open-source": "Fully disclosed"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+  },
+  {
+   "name": "Gnumeric",
+   "fields": {
+    "operating-system": "Unix-like (Linux included)",
+    "format": ".gnm, .gnumeric"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_free_and_open-source_software_packages"
+  },
+  {
+   "name": "GNU Oleo",
+   "fields": {
+    "operating-system": "Linux",
+    "format": ".oleo [ 34 ]"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_free_and_open-source_software_packages"
+  },
+  {
+   "name": "Pyspread",
+   "fields": {
+    "operating-system": "Unix-like, Windows",
+    "format": ".CSV, .XLS, .SVG, .PDF"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_free_and_open-source_software_packages"
+  },
+  {
+   "name": "Sheetster",
+   "fields": {
+    "operating-system": "Cross-platform",
+    "format": "JSON, XML, .XLS, .CSV, xlsx/.ooxml, .exml, .zip"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_free_and_open-source_software_packages"
+  },
+  {
+   "name": "Documents",
+   "fields": {
+    "source-file": ".md, .tex, .odt",
+    "distribution-format": ".pdf"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Open_source"
+  },
+  {
+   "name": "Images",
+   "fields": {
+    "source-file": ".svg, .psd",
+    "distribution-format": ".png, .jpg"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Open_source"
+  },
+  {
+   "name": "Fonts",
+   "fields": {
+    "source-file": ".glyphs, .ufo",
+    "distribution-format": ".ttf, .otf, .woff"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Open_source"
+  },
+  {
+   "name": "Hardware",
+   "fields": {
+    "source-file": ".fcstd, .kicad",
+    "distribution-format": ".stl, .gerber"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Open_source"
+  },
+  {
+   "name": "Software",
+   "fields": {
+    "source-file": ".c, .go, .py",
+    "distribution-format": "executable"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Open_source"
+  },
+  {
+   "name": "Music",
+   "fields": {
+    "source-file": ".mid, .aup",
+    "distribution-format": ".mp3"
+   },
+   "sourceUrl": "https://en.wikipedia.org/wiki/Open_source"
+  }
+ ]
+}

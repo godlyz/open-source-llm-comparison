@@ -1,0 +1,253 @@
+{
+  "title": "Open Source LLM Comparison: Sourced, Dated Benchmarks",
+  "description": "Compare open source LLMs on parameters, license, context length and MMLU-Pro. Every figure links to its model card with the date it was checked. Free to read.",
+  "h1": "Open Source LLM Comparison",
+  "heroText": "This table compares open source LLMs on the facts that decide a choice: parameter count, license, context length and benchmark score. Every figure is copied from the model maker's own model card and carries the date it was checked. Reading is free and needs no sign-up.",
+  "ctas": [
+    {
+      "label": "Compare self-hosting and API cost",
+      "href": "/self-host-vs-api-cost/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "quick-answer",
+      "title": "The short answer",
+      "body": "No single model wins every job, so the useful question is which one fits your hardware, license needs and workload. These three cover most projects today.",
+      "items": [
+        {
+          "title": "Highest score on this page",
+          "body": "Llama 3.3 70B posts the best MMLU-Pro result here and is a dense model, so every parameter works on every token."
+        },
+        {
+          "title": "Close behind on less hardware per token",
+          "body": "DeepSeek-V3 is a mixture of experts with 671B total parameters, of which 37B are active per token. It still needs a multi-GPU server to run."
+        },
+        {
+          "title": "Smallest and easiest to ship",
+          "body": "Phi-3.5-mini has 3.8B parameters under the MIT license. It is the easiest model here to run and bundle in a product."
+        }
+      ]
+    },
+    {
+      "id": "comparison-table",
+      "title": "Comparison table",
+      "body": "Scores are MMLU-Pro, a harder version of the MMLU knowledge test, as published on each model card. The date is when the figure was last checked.",
+      "table": {
+        "caption": "Open source LLM comparison, checked 29 Dec 2026",
+        "columns": [
+          "Model",
+          "Parameters",
+          "License",
+          "Context",
+          "MMLU-Pro",
+          "Checked"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Llama 3.3 70B Instruct",
+              "70B",
+              "Llama 3.3 Community License",
+              "128K",
+              "65.9",
+              "2026-12-29"
+            ],
+            "status": "working",
+            "recordKey": "llama-3-3-70b",
+            "evidenceRefs": [
+              "ev_154",
+              "ev_159"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
+          },
+          {
+            "cells": [
+              "DeepSeek-V3",
+              "671B total, 37B active",
+              "DeepSeek license",
+              "128K",
+              "64.4",
+              "2026-12-29"
+            ],
+            "status": "working",
+            "recordKey": "deepseek-v3",
+            "evidenceRefs": [
+              "ev_156",
+              "ev_160"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V3"
+          },
+          {
+            "cells": [
+              "Phi-3.5-mini-instruct",
+              "3.8B",
+              "MIT",
+              "128K",
+              "47.9",
+              "2026-12-29"
+            ],
+            "status": "working",
+            "recordKey": "phi-3-5-mini",
+            "evidenceRefs": [
+              "ev_157",
+              "ev_158"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "body": "Work through these four checks in order and you will usually be left with one or two candidates.",
+      "steps": [
+        {
+          "title": "Start from your memory budget",
+          "body": "At 16-bit precision a model needs roughly 2 bytes of memory per parameter, so a 70B model wants about 140GB before any room for its context. Smaller sizes are the same sum with smaller numbers."
+        },
+        {
+          "title": "Read the license terms",
+          "body": "Permissive licenses such as Apache 2.0 let you use and redistribute a model with few conditions. Community-style licenses add their own limits, so read the terms attached to the weights before you ship."
+        },
+        {
+          "title": "Match the context length",
+          "body": "A context of 128K tokens fits long documents or a large codebase in one request. If your inputs are short, a long context adds memory cost without adding value."
+        },
+        {
+          "title": "Use benchmark scores as a filter, not a verdict",
+          "body": "MMLU measures knowledge across many school and professional subjects. A gap of a few points rarely shows in a real app, so test the finalists on your own prompts."
+        }
+      ]
+    },
+    {
+      "id": "by-use-case",
+      "title": "By use case",
+      "body": "The right model changes with the machine you own.",
+      "items": [
+        {
+          "title": "Laptop or edge device",
+          "body": "Phi-3.5-mini is small enough to run without a dedicated GPU and fast enough for reply-as-you-type features."
+        },
+        {
+          "title": "One GPU server",
+          "body": "Llama 3.3 70B suits a chat or assistant workload on a single machine that has the memory for it."
+        },
+        {
+          "title": "A multi-GPU cluster",
+          "body": "DeepSeek-V3 uses only a fraction of its parameters for each token, which keeps its running cost below what the total size suggests. Pick it when quality matters most and you have the hardware."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Where the numbers come from",
+      "body": "Each row links to the model maker's own model card on Hugging Face, where the license, context length and benchmark results are published. Rows are re-read every month and the date in the table changes when a figure does.",
+      "items": [
+        {
+          "title": "Scores are reported, not re-run",
+          "body": "This site does not run its own benchmark suite. It quotes the maker's published figure, which is why the same model can score differently on an independent leaderboard."
+        },
+        {
+          "title": "Corrections are welcome",
+          "body": "If a number here differs from its source, send the model name and the figure you expected through the [contact page](/contact/) and the row will be re-checked."
+        },
+        {
+          "title": "Keep a shortlist and watch for changes",
+          "body": "A [paid plan](/pricing/) adds saved shortlists, cost scenarios and alerts when a model you watch changes."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Pick your model",
+      "body": "Scroll back to the table and start from the machine you own."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which open source LLM is best overall?",
+      "answer": "No row here wins outright. Llama 3.3 70B leads DeepSeek-V3 on MMLU-Pro by 1.5 points, a gap too small to settle the choice. The machine you can run it on probably will."
+    },
+    {
+      "question": "Does the table include closed models like GPT-4o or Claude?",
+      "answer": "No. It lists models whose weights can be downloaded, which is what open source and open-weight mean here. Closed models are served only through their maker's API, so their license and self-hosting columns would not apply."
+    },
+    {
+      "question": "Should I self-host or use an API?",
+      "answer": "It depends on your monthly token volume and how steadily you use it. Self-hosting pays for the GPUs whether or not they are busy, so low or bursty traffic usually favors an API. The [self-host vs API cost calculator](/self-host-vs-api-cost/) works out your break-even point."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#org",
+        "name": "Open Source LLM Comparison",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#site",
+        "url": "https://site.example/",
+        "name": "Open Source LLM Comparison",
+        "publisher": {
+          "@id": "https://site.example/#org"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://site.example/",
+        "url": "https://site.example/",
+        "name": "Open Source LLM Comparison",
+        "isPartOf": {
+          "@id": "https://site.example/#site"
+        },
+        "publisher": {
+          "@id": "https://site.example/#org"
+        },
+        "about": "Comparison of open source large language models on parameters, license, context length and MMLU-Pro score"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "isPartOf": {
+          "@id": "https://site.example/"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which open source LLM is best overall?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No row here wins outright. Llama 3.3 70B leads DeepSeek-V3 on MMLU-Pro by 1.5 points, a gap too small to settle the choice. The machine you can run it on probably will."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the table include closed models like GPT-4o or Claude?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It lists models whose weights can be downloaded, which is what open source and open-weight mean here. Closed models are served only through their maker's API, so their license and self-hosting columns would not apply."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I self-host or use an API?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on your monthly token volume and how steadily you use it. Self-hosting pays for the GPUs whether or not they are busy, so low or bursty traffic usually favors an API. The self-host vs API cost calculator works out your break-even point."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

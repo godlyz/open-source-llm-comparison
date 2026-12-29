@@ -1,0 +1,23 @@
+{
+  "available": [
+    "/images/gpu-server-rack.png",
+    "/images/vision-manifest.json",
+    "/images/entities/llama-3-3-70b.svg",
+    "/images/entities/deepseek-v3.svg",
+    "/images/entities/phi-3-5-mini.svg",
+    "/images/entities/lambda-a10.svg",
+    "/images/entities/lambda-a100-40.svg",
+    "/images/entities/lambda-a6000.svg",
+    "/images/entities/lambda-h100-pcie.svg",
+    "/images/entities/lambda-gh200.svg",
+    "/images/entities/ds-flash-in-miss-peak.svg",
+    "/images/entities/ds-flash-out-peak.svg",
+    "/images/entities/ds-flash-in-hit-peak.svg",
+    "/images/entities/usage-per-month.svg",
+    "/images/entities/saved-shortlists.svg",
+    "/images/entities/cost-scenarios.svg",
+    "/images/entities/watched-models.svg",
+    "/images/entities/seats.svg"
+  ],
+  "missing": []
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Open Source LLM Comparison: Cookie Policy",
+  "description": "Which cookies Open Source LLM Comparison sets: sign-in and preference cookies only. No advertising cookies, no third-party trackers.",
+  "h1": "Cookie Policy",
+  "heroText": "The site sets a few cookies so a signed-in session and your saved preferences survive a page reload. It sets no advertising cookies.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "list",
+      "title": "Cookies the site sets",
+      "body": "All of them are first-party and none is used to follow you to other sites.",
+      "items": [
+        {
+          "title": "Sign-in",
+          "body": "Keeps you signed in after you log in. Without it you would have to sign in again on every page."
+        },
+        {
+          "title": "Preferences",
+          "body": "Remembers settings such as how you want the comparison table sorted."
+        },
+        {
+          "title": "Checkout session",
+          "body": "Set only while you pay and used by Stripe to recognise the checkout. See the [privacy policy](/privacy/) for payments."
+        }
+      ]
+    },
+    {
+      "id": "control",
+      "title": "Your choices",
+      "body": "You can block or delete these cookies in your browser. Blocking the sign-in cookie means paid features and saved shortlists will not be available until you sign in again."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

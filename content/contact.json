@@ -1,0 +1,52 @@
+{
+  "title": "Open Source LLM Comparison: Contact and Corrections",
+  "description": "Report a wrong benchmark score, context window or price on Open Source LLM Comparison, request a feature or deletion, or ask about a plan. The form keeps your message.",
+  "h1": "Contact and Corrections",
+  "heroText": "Use the form on this page to reach the site. Messages arrive through the site's own form and are kept for its owner, who answers each one.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "corrections",
+      "title": "Report a wrong figure",
+      "body": "A correction is the most useful message you can send. Include enough to find and check the row.",
+      "items": [
+        {
+          "title": "What to include",
+          "body": "The model name, the field that looks wrong (benchmark scores, context window, license, quantization options, cost per million tokens) and the source page that gives the right value."
+        },
+        {
+          "title": "What happens next",
+          "body": "The figure is checked against the model card or the provider's page, then corrected or left with a note on the [comparison table](/)."
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other messages",
+      "body": "Feature requests, plan and billing questions, and privacy requests all come through the same form.",
+      "items": [
+        {
+          "title": "A missing model or feature",
+          "body": "Name the model or the feature and the decision it would help you make, such as a self-hosting estimate the [cost calculator](/self-host-vs-api-cost/) cannot answer yet."
+        },
+        {
+          "title": "Billing",
+          "body": "Send the plan, the amount and the charge date. Refund conditions are on the [refund page](/refund/)."
+        },
+        {
+          "title": "Your data",
+          "body": "Ask for a copy or deletion of your account and saved lists. See the [privacy policy](/privacy/) for what is stored."
+        }
+      ]
+    },
+    {
+      "id": "cannot",
+      "title": "What the site cannot help with",
+      "body": "This is an independent site, not a model provider. It cannot answer for a model's makers, grant access to a model, or troubleshoot a local installation, and it does not accept marketing or link-exchange requests."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage"
+  }
+}
