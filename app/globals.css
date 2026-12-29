@@ -823,7 +823,8 @@ a:hover {
 .ss-primary:hover { background: var(--accent-ink); color: var(--on-accent); }
 /* Reading sections written by the page itself sit on the full grid row, then
    take the feature width: otherwise the kit's measure track (80ch) centres them. */
-.lc-page > .lc-copy, .lc-page > .lc-calc, .lc-page > .lc-tool-title, .lc-page > .lc-lede, .lc-page > .lc-page-head { grid-column: full; }
+.lc-page > .lc-copy, .lc-page > .lc-calc, .lc-page > .lc-tool-title, .lc-page > .lc-lede, .lc-page > .lc-page-head,
+.lc-page > .ss-section.lc-section { grid-column: full; }
 a.ss-primary, a.ss-primary:link, a.ss-primary:visited { color: var(--on-accent) !important; }
 .lc-contact-grid > * { min-width: 0; }
 .lc-contact-aside section { margin-bottom: 28px; }

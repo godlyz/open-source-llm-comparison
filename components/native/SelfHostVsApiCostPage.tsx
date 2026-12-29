@@ -20,6 +20,7 @@ const mTok = (n: number) => (n >= 1 ? n.toFixed(n >= 10 ? 0 : 1) : n.toFixed(2))
 export default function SelfHostVsApiCostPage({ config, content, currentPath, language }: Props) {
   const [v, setV] = useState({ gpu_rate: "2.0", hours_per_month: "720", input_tokens_m: "200", input_rate: "0.2", output_tokens_m: "50", output_rate: "0.6" });
   const [scale, setScale] = useState(1);
+  const [ran, setRan] = useState(false);
   const set = (k: string) => (e: React.ChangeEvent<HTMLInputElement>) => setV((s) => ({ ...s, [k]: e.target.value }));
 
   const r = useMemo(() => {
@@ -42,7 +43,8 @@ export default function SelfHostVsApiCostPage({ config, content, currentPath, la
         <h1 className="lc-tool-title">{content.h1}</h1>
         <p className="lc-lede lc-prose"><Inline text={content.heroText} /></p>
 
-        <form className="lc-calc" id="cost-calculator" data-tool="break-even" data-capability="break-even" data-operation="formula" data-state="idle" onSubmit={(e) => e.preventDefault()} aria-label="Break-even calculator">
+        <form className="lc-calc" id="cost-calculator" data-tool="break-even" data-capability="break-even" data-operation="formula" data-state={ran ? (r.valid ? "success" : "error") : "idle"} onSubmit={(e) => { e.preventDefault(); setRan(true); }} aria-label="Break-even calculator">
+          <button type="submit" className="lc-btn ss-primary" data-jtbd-action="calculate" data-testid="break-even-run" style={{ justifySelf: "start" }}>Compare monthly costs</button>
           <div className="lc-calc-fields">
             <label>GPU hourly rate (USD)<input className="lc-input" id="gpu_rate" name="gpu_rate" type="number" inputMode="decimal" min="0" step="0.01" value={v.gpu_rate} onChange={set("gpu_rate")} /></label>
             <label>Hours per month<input className="lc-input" id="hours_per_month" name="hours_per_month" type="number" inputMode="numeric" min="0" step="1" value={v.hours_per_month} onChange={set("hours_per_month")} /></label>
@@ -57,7 +59,7 @@ export default function SelfHostVsApiCostPage({ config, content, currentPath, la
               <button key={m} type="button" className="lc-chip" aria-pressed={scale === m} onClick={() => setScale(m)} style={{ marginLeft: 8 }}>{m < 1 ? "Quarter" : m === 1 ? "×1" : "×4"}</button>
             ))}
           </p>
-          <div className="lc-calc-result" data-tool-output role="status" aria-live="polite" data-state={r.valid ? "success" : "error"}>
+          <div className="lc-calc-result" data-tool-output role="status" aria-live="polite" data-state={ran && r.valid ? "success" : ran ? "error" : "idle"}>
             <div className="lc-figure"><span>Self-host, monthly</span><b>{usd(r.hardware)}</b></div>
             <div className="lc-figure lc-figure--ochre"><span>API, monthly</span><b>{r.valid ? usd(r.api) : "—"}</b></div>
             <div className="lc-figure"><span>Cheaper today</span><b style={{ fontSize: 22 }}>{r.valid ? (r.cheaper === "self-host" ? "Self-hosting" : "The API") : "Add a price"}</b>{r.valid && r.even > 0 ? <span style={{ display: "block", fontSize: 14, marginTop: 4 }}>Break-even at {mTok(r.even)} tokens a month</span> : null}</div>
