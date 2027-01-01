@@ -74,6 +74,7 @@ export default function SelfHostVsApiCostPage({ config, content, currentPath, la
                   <p className="lc-prose"><Inline text={sec.body} /></p>
                   {ctas.filter((c) => c.href.startsWith("/#")).map((c) => <a key={c.href} className="lc-btn lc-btn-primary" href={c.href}>{c.label}</a>)}
                   {ctas.filter((c) => !c.href.startsWith("/#")).map((c) => <Link key={c.href} className="lc-btn ss-primary" href={c.href}>{c.label}</Link>)}
+                  <p className="lc-prose">Want to know where these figures come from and how they are kept honest? <Link href="/about/">About Open Source LLM Comparison</Link> explains the primary sources, the monthly re-check and how to report a correction.</p>
                 </div>
               </Section>
             );

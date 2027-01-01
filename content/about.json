@@ -1,0 +1,140 @@
+{
+  "title": "About Open Source LLM Comparison: Sources, Dates, Policy",
+  "description": "What this site is, where every benchmark figure comes from, how our data is refreshed, and our editorial policy: independent, sourced and dated. Free to read.",
+  "h1": "About Open Source LLM Comparison",
+  "heroText": "Open Source LLM Comparison is an independent reference for engineers and small teams choosing between open-source large language models. Every figure on the site — a benchmark score, a parameter count, a context window, a price — is taken from a public primary source and stamped with the date we last checked it, so a conclusion written here can be quoted straight into a design doc without a footnote hunt. The comparison table, the model pages and the cost calculator are all free to read: no account to create, no vendor pays for a placement, and no number is published without a source link. This page explains where the data comes from, how the comparison tool behaves, how the site earns trust, and what to do when a figure looks wrong.",
+  "ctas": [
+    {
+      "label": "Open the comparison table",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Run the cost calculator",
+      "href": "/self-host-vs-api-cost/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-is",
+      "title": "What this site is",
+      "body": "Open Source LLM Comparison is a side-by-side comparison of open-source large language models, built for one job: helping you settle on a model for a project and write down why. The homepage comparison table lines up the current mainstream open-source models across three kinds of information.\n\nFirst, benchmark scores. The table's headline benchmark is MMLU-Pro, read from each source's own published result rather than re-run by us, so the score you see is the score the source stands behind.\n\nSecond, license terms. An open-source model is only usable in your project if its license permits what you plan to do with it, so license terms sit next to the benchmarks, not buried on a detail page.\n\nThird, deployment factors: total parameter count, active parameters for mixture-of-experts models, context window, and the VRAM needed to serve the model. These are the numbers that decide whether a candidate can actually run on hardware you can afford.\n\nThe advantage is stated plainly: every figure carries its primary source and the date it was last checked. Most comparison pages on the web show numbers with neither, which is why their conclusions cannot be quoted. Ours can.",
+      "items": [
+        {
+          "title": "Built to be quoted",
+          "body": "The intended outcome of a visit is a written conclusion: this model, for this use case, at this memory footprint, at this cost. Every number that supports such a conclusion links to where it came from and says when it was verified."
+        },
+        {
+          "title": "Open-source models only",
+          "body": "The site compares open-weight models with published parameter counts and inspectable license terms. Proprietary, closed models appear only where an API price is needed as the other side of a cost comparison."
+        },
+        {
+          "title": "Editorial, not a leaderboard",
+          "body": "We do not run models, score them ourselves, or host anything. The site's work is checking published figures, dating them, and arranging them so a decision falls out of the table."
+        }
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "title": "How to use the comparison tool",
+      "body": "Everything happens on the [homepage comparison table](/), and the flow is pick, filter, compare, export.\n\nYou pick models by selecting them in the table — the ones you choose stay in view and the rest drop away, so the table shrinks to just your candidates. You narrow the field before or after picking with two filters: the use-case filter keeps only models suited to a declared job, and the VRAM filter keeps only models that fit a memory budget you name. The two filters combine, so \"code assistance on a 24 GB card\" is one pass, not a manual scan of every row.\n\nWhat remains is the comparison: your selected models side by side, each cell showing the figure, its source and its last-checked date. You read the columns that matter for your decision and ignore the rest.\n\nWhen the table shows the comparison you need, you export it. The export carries the table as filtered and picked — your candidates, your columns, with the source and date information intact — so what lands in your document or ticket matches what the site showed you, and anyone reading it later can trace the figures the same way you did.",
+      "items": [
+        {
+          "title": "Step one: pick",
+          "body": "Select the candidate models on the homepage table. Selection drives everything downstream: the filters and the export operate on the models you have picked."
+        },
+        {
+          "title": "Step two: filter",
+          "body": "Use the use-case filter to cut the field to models suited to the job, and the VRAM filter to cut it to models your hardware can serve. Together they should leave two or three candidates, not thirty rows."
+        },
+        {
+          "title": "Step three: compare",
+          "body": "Read your picked models side by side. Benchmarks, license, parameters, active parameters, context window and VRAM sit in aligned columns, so a difference between two candidates is a glance, not a research task."
+        },
+        {
+          "title": "Step four: export",
+          "body": "Export the table once it shows the comparison you need. The exported table keeps the source and last-checked information with each figure."
+        },
+        {
+          "title": "When to come here next",
+          "body": "If the decision is between self-hosting a candidate and calling a hosted API instead, the table narrows the models and the [cost calculator](/self-host-vs-api-cost/) settles the money. The two are designed to be used in that order."
+        }
+      ]
+    },
+    {
+      "id": "where-data-comes-from",
+      "title": "Where the data comes from",
+      "body": "Nothing on this site is self-measured. Every published figure is taken from a public primary source in one of three categories, cited at the point where the figure appears.\n\nVendor model cards come first. When a model's authors publish a parameter count, a context window or a benchmark score, that document is the source of record for it.\n\nPublic leaderboards come second. Where a benchmark result is established through a public evaluation effort rather than the vendor's own card, the leaderboard entry is cited, with the same discipline: the score in the units the leaderboard publishes, such as MMLU and HumanEval scores.\n\nPublished price pages come third. API and hosted-GPU prices are read from the provider's own pricing page, in the units the provider charges in — for API models, cost per million tokens, with input, output and any cache or off-peak distinction kept separate rather than flattened into one blended rate.\n\nTwo rules apply across all three categories. Each figure is dated with its last check, shown beside it, so you can judge how fresh it is before you rely on it. And a figure without a source link is not published at all: if we cannot say where a number came from, the cell stays empty rather than filled with something plausible.",
+      "items": [
+        {
+          "title": "Vendor model cards",
+          "body": "The authors' own documentation is the first reference for parameters, context window, license and reported benchmark scores. Where a model card and another source disagree, that disagreement is visible rather than averaged away."
+        },
+        {
+          "title": "Public leaderboards",
+          "body": "Community and research evaluation efforts supply benchmark results where they are the established public record, cited in their published units — MMLU and HumanEval scores among them."
+        },
+        {
+          "title": "Published price pages",
+          "body": "Prices come from the provider's own pricing page, stated per million tokens for API models and with the price's components — input, output, cache and off-peak rates — left distinct."
+        }
+      ]
+    },
+    {
+      "id": "cost-angle",
+      "title": "The cost calculator",
+      "body": "Choosing a model usually ends in a second question: is it cheaper to serve this model ourselves or to call a hosted API? That question has its own page, the [self-host vs API cost calculator](/self-host-vs-api-cost/).\n\nThe calculator estimates the monthly cost of self-hosting an open-source model against the monthly cost of the same workload over an API. Its assumptions are configurable: you set the workload, the hardware and the prices that match your situation instead of accepting a generic scenario, because a break-even point that comes from someone else's assumptions is not a decision you can defend.\n\nThe formulas are visible. The page shows how each result is produced from the inputs, so you can recompute any number by hand and check that the tool agrees. Nothing is hidden behind a model you cannot inspect.\n\nThis page deliberately stops at explaining what the calculator does. The inputs, the formulas, the worked example and the result all live on the calculator page itself, so there is one place where the cost arithmetic happens and one place to check it."
+    },
+    {
+      "id": "editorial-policy",
+      "title": "Editorial policy",
+      "body": "The site's usefulness depends on being a source you can cite, so the policy is written down rather than implied.\n\nIndependence: the site takes no vendor sponsorship, and nothing on it should be read as affiliation with, endorsement by, or endorsement of any model vendor. Models appear in the table because they are relevant to the comparison, and for no other reason. If a vendor's model is weak on a benchmark, its row says so like any other row.\n\nSourcing: numbers without a source link are not published. A cell is either a cited figure with a check date or an empty cell — there is no third state where an unsourced number appears because it fills a gap nicely.\n\nDating: every page shows its lastModified date, so a reader can see how current the page as a whole is, not just individual figures.\n\nAccess: the whole site is free to read. There is no registration wall, no paywalled comparison, and no page whose conclusion is teased but withheld. A reference that engineers quote has to be readable when they arrive from a search result or a colleague's link.",
+      "items": [
+        {
+          "title": "No sponsorship, no implied affiliation",
+          "body": "No vendor pays for placement, ordering or wording anywhere on the site, and no content should suggest a relationship with any model vendor that does not exist."
+        },
+        {
+          "title": "Sourced or absent",
+          "body": "A figure appears only with a link to its primary source. Where a source cannot be established, the field is left unknown rather than guessed."
+        },
+        {
+          "title": "Dated on every page",
+          "body": "Each page carries its lastModified date; individual figures carry their own last-checked date, which can be more recent or older than the page around them."
+        },
+        {
+          "title": "Free to read, no account",
+          "body": "The comparison table, model pages, methodology explanations and the cost calculator are all readable in full without registration."
+        }
+      ]
+    },
+    {
+      "id": "refresh-and-corrections",
+      "title": "How the data is refreshed, and how to correct it",
+      "body": "Model releases move quickly and prices move faster, so a comparison that was right last quarter can mislead this one. The comparison data is re-checked on a monthly cadence: each month, the figures on the table are read again against their primary sources, and any figure that has changed is updated together with its date.\n\nBecause every figure shows its own last-checked date, you do not have to trust the site's cadence — you can see, per number, when it was last verified against the source. A figure checked this month and one checked last month can legitimately sit in the same table; the dates tell you which to re-verify yourself if your decision is sensitive.\n\nCorrections are wanted and acted on. If a figure is wrong, a source link is broken, a model has been superseded, or a price has moved without the table catching it, report it through the [contact page](/contact/). Corrections are checked against the primary source before the figure is changed, and the figure's last-checked date moves when it is."
+    },
+    {
+      "id": "what-it-is-for",
+      "title": "What this is for",
+      "body": "The site exists so that the next time you have to choose an open-source model — for a new project, after a new release, or when an inference bill needs justifying — the evidence for the decision is on one page, each number traceable, each trace dated.\n\nIf you are choosing between models, start at the [homepage comparison table](/): pick your candidates, filter by use case or VRAM, compare, and export what you find. If the models are settled and the question is money, go to the [cost calculator](/self-host-vs-api-cost/) and work out where self-hosting and the API break even for your workload.\n\nAnd if you find a figure here that disagrees with its source, the same [contact page](/contact/) that takes corrections is where the fix starts. A comparison site is only as good as its most recent verified number; keeping that true is a job shared between the monthly check and the readers who use the table."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do you run the benchmarks yourselves?",
+      "answer": "No. The site does not execute models or produce its own scores. Every benchmark figure is quoted from a primary source — a vendor model card or a public leaderboard — with a link and a last-checked date. If you need a score produced under your own evaluation setup, the source link is where to start."
+    },
+    {
+      "question": "What does an empty cell in the table mean?",
+      "answer": "That no public primary source states the value. An unknown figure is left empty rather than filled with an estimate, and no derived result is calculated from a missing value — a comparison that depends on a number nobody published says so instead of pretending otherwise."
+    },
+    {
+      "question": "What happens when a model gets a new version?",
+      "answer": "The row is updated at the next monthly re-check: figures move to the new checkpoint's published values, the source links point at the new model card, and the last-checked dates move with them. Between re-checks, the dates on each figure tell you whether a release newer than the data may exist."
+    },
+    {
+      "question": "Can I use the figures in my own report or post?",
+      "answer": "Yes — that is what the site is built for. Quote the figure together with its source link and its last-checked date, both of which travel with the exported table, so your readers can verify the number the same way you did."
+    }
+  ]
+}
