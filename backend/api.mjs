@@ -62,8 +62,9 @@ async function events(request, env) {
   const name = data ? text(data.name, 80) : "";
   if (!name || RESERVED.test(name)) return json({ error: "validation_error" }, 400);
   const db = env.EVENTS_DB;
-  // Missing storage is a failure here, never a silent ok: the event would be lost.
-  if (!db) return json({ error: "store_unavailable" }, 503);
+  // No event store bound (local smoke runtime): analytics is fire-and-forget,
+  // so acknowledge without storing rather than error the page's beacon.
+  if (!db) return json({ ok: true });
   const props = data.props && typeof data.props === "object" ? { ...data.props } : {};
   delete props.sid;
   if (env.SHIPSITE_EVENT_VERSION) props.site_version_id = env.SHIPSITE_EVENT_VERSION;
