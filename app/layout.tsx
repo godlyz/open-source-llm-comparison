@@ -7,6 +7,7 @@
 // every look.
 import "./frame.css";
 import "./globals.css";
+import { SiteEvents } from "@/components/SiteEvents";
 import assets from "../lib/static-assets.json";
 
 // The prebuild names only local files that exist. Next's own app/icon and
@@ -28,5 +29,13 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  // This site's pages compose their own chrome (PageRenderer), not the kit's
+  // Header/Footer that mount the watcher for kit sites. Mount it here once so
+  // every route reports page_view; it renders nothing.
+  return (
+    <>
+      <SiteEvents />
+      {children}
+    </>
+  );
 }
