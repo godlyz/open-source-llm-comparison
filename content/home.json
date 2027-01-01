@@ -5,9 +5,9 @@
   "heroText": "This table compares open source LLMs on the facts that decide a choice: parameter count, license, context length and benchmark score. Every figure is copied from the model maker's own model card and carries the date it was checked. Reading is free and needs no sign-up.",
   "ctas": [
     {
-      "label": "Compare self-hosting and API cost",
-      "href": "/self-host-vs-api-cost/",
-      "primary": false
+      "label": "Search the ledger",
+      "href": "#comparison-table",
+      "primary": true
     }
   ],
   "sections": [

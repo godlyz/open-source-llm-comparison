@@ -219,7 +219,7 @@ export default function HomePage() {
           <div className="ss-container lc-closing">
             <h2 id="closing-title">{closing?.title ?? "Back to the ledger"}</h2>
             {closing?.body ? paragraphs(closing.body) : null}
-            <Link className="lc-btn ss-primary" href="#ledger-title" data-shipsite-cta="">
+            <Link className="lc-btn ss-primary" href={cta?.href ?? "#comparison-table"} data-shipsite-cta="">
               {cta?.label ?? "Filter the table"}
             </Link>
           </div>
