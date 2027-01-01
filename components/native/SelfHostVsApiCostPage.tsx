@@ -40,17 +40,18 @@ export default function SelfHostVsApiCostPage({ config, content, currentPath, la
       <a className="ss-skip" href="#main">Skip to content</a>
       <SiteHeader config={config} currentPath={currentPath} language={language} />
       <main id="main" className="lc-page">
-        <h1 className="lc-tool-title">{content.h1}</h1>
+        <h1 className="text-display">{content.h1}</h1>
+        <p className="lc-plan-closed">The table and the calculator are free; a paid plan only adds saved shortlists, cost scenarios and watched models.</p>
         <p className="lc-lede lc-prose"><Inline text={content.heroText} /></p>
 
         <form className="lc-calc" id="cost-calculator" data-tool="break-even" data-capability="break-even" data-operation="formula" data-state={ran ? (r.valid ? "success" : "error") : "idle"} onSubmit={(e) => { e.preventDefault(); setRan(true); }} aria-label="Break-even calculator">
           <button type="submit" className="lc-btn ss-primary" data-jtbd-action="calculate" data-testid="break-even-run" style={{ justifySelf: "start" }}>Compare monthly costs</button>
           <div className="lc-calc-fields">
             <label>GPU hourly rate (USD)<input className="lc-input" id="gpu_rate" name="gpu_rate" type="number" inputMode="decimal" min="0" step="0.01" value={v.gpu_rate} onChange={set("gpu_rate")} /></label>
-            <label>Hours per month<input className="lc-input" id="hours_per_month" name="hours_per_month" type="number" inputMode="numeric" min="0" step="1" value={v.hours_per_month} onChange={set("hours_per_month")} /></label>
-            <label>Input tokens per month (millions)<input className="lc-input" id="input_tokens_m" name="input_tokens_m" type="number" inputMode="decimal" min="0" step="1" value={v.input_tokens_m} onChange={set("input_tokens_m")} /></label>
+            <label>GPU hours<input className="lc-input" id="hours_per_month" name="hours_per_month" type="number" inputMode="numeric" min="0" step="1" value={v.hours_per_month} onChange={set("hours_per_month")} /></label>
+            <label>Input tokens (millions)<input className="lc-input" id="input_tokens_m" name="input_tokens_m" type="number" inputMode="decimal" min="0" step="1" value={v.input_tokens_m} onChange={set("input_tokens_m")} /></label>
             <label>API input price (USD per million)<input className="lc-input" id="input_rate" name="input_rate" type="number" inputMode="decimal" min="0" step="0.01" value={v.input_rate} onChange={set("input_rate")} /></label>
-            <label>Output tokens per month (millions)<input className="lc-input" id="output_tokens_m" name="output_tokens_m" type="number" inputMode="decimal" min="0" step="1" value={v.output_tokens_m} onChange={set("output_tokens_m")} /></label>
+            <label>Output tokens (millions)<input className="lc-input" id="output_tokens_m" name="output_tokens_m" type="number" inputMode="decimal" min="0" step="1" value={v.output_tokens_m} onChange={set("output_tokens_m")} /></label>
             <label>API output price (USD per million)<input className="lc-input" id="output_rate" name="output_rate" type="number" inputMode="decimal" min="0" step="0.01" value={v.output_rate} onChange={set("output_rate")} /></label>
           </div>
           <p className="lc-ledger-count" style={{ margin: 0 }}>
