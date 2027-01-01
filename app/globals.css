@@ -799,6 +799,9 @@ a:hover {
 }
 .lc-page > .ss-band { padding-inline: 0; }
 .lc-page > .ss-band > * { box-sizing: border-box; inline-size: min(var(--ss-feature), 100% - 2 * var(--ss-gutter)); margin-inline: auto; }
+/* A section that is itself already feature-width must not re-inset its content,
+   or its text starts one gutter further in than the page's other blocks. */
+.lc-page > .lc-section > * { inline-size: 100%; }
 .lc-page .lc-section { display: grid; row-gap: var(--ss-section); }
 .lc-page .lc-section + .lc-section { padding-block-start: 0; }
 .lc-copy { display: grid; gap: 16px; }
