@@ -155,6 +155,17 @@ function Ledger() {
             <option value="gpu">One GPU (up to 80B)</option>
           </select>
         </div>
+        <button
+          type="button"
+          className="lc-btn lc-ledger-reset"
+          onClick={() => {
+            setQ("");
+            setLicence(LICENCES[0]);
+            setFits("any");
+          }}
+        >
+          Reset filters
+        </button>
         <p className="lc-ledger-count" role="status" aria-live="polite" data-tool-output="">
           <b>{list.length}</b> of {rows.length} models
         </p>
