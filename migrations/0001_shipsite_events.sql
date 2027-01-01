@@ -1,0 +1,3 @@
+-- No schema here: shipsite_events is created by the contract's 0001_core.sql
+-- (id, name, path, props, created_at). This migration only records that the
+-- site's dedicated event databases carry the same contract schema.

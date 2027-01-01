@@ -42,6 +42,15 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-58fb3501-53b-open-source-llm.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
 
+# This site's own event record only (POST /api/_site/events and the Worker's own
+# server funnel events). Never shared with orders or billing, and never another
+# site's database.
+[[env.preview.d1_databases]]
+binding = "EVENTS_DB"
+database_name = "open-source-llm-comparison-events-preview"
+database_id = "adec8438-6639-4c51-9664-4b990d5c53e7"
+migrations_dir = "migrations"
+
 [env.production]
 name = "open-source-llm-comparison"
 workers_dev = true
@@ -61,3 +70,10 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-58fb3501-53b-open-source-llm.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+# Separate production event database: preview data stays isolated from it.
+[[env.production.d1_databases]]
+binding = "EVENTS_DB"
+database_name = "open-source-llm-comparison-events"
+database_id = "414716e4-326c-41e2-92e8-1395fe9d9dc1"
+migrations_dir = "migrations"

@@ -48,23 +48,31 @@ async function contact(request, env) {
 }
 
 // Aggregate events from the page's own code: {name, path, props}. No identifiers are kept.
+// The server-only funnel names (checkout_started, purchase, refund, …) are written by the
+// Worker's own code with evs_ ids and are refused from the page. Every insert (page or
+// server) uses the one evs_ id: "evs_" + 16 lowercase hex, never "evt_".
 const RESERVED = /^(purchase|refund|paid_task|checkout_started|checkout_completed)$/;
+export const eventId = () => {
+  const bytes = crypto.getRandomValues(new Uint8Array(8));
+  return "evs_" + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+};
 async function events(request, env) {
   if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405, { allow: "POST" });
   const data = await readJson(request);
   const name = data ? text(data.name, 80) : "";
   if (!name || RESERVED.test(name)) return json({ error: "validation_error" }, 400);
+  const db = env.EVENTS_DB;
+  // Missing storage is a failure here, never a silent ok: the event would be lost.
+  if (!db) return json({ error: "store_unavailable" }, 503);
   const props = data.props && typeof data.props === "object" ? { ...data.props } : {};
   delete props.sid;
   if (env.SHIPSITE_EVENT_VERSION) props.site_version_id = env.SHIPSITE_EVENT_VERSION;
   if (request.headers.get("x-shipsite-probe") === "1" || request.headers.get("x-shipsite-qa-visit") === "1") props.probe = 1;
-  if (env.DB) {
-    try {
-      await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, created_at) VALUES (?, ?, ?, ?, ?)")
-        .bind("evt_" + crypto.randomUUID(), name, text(data.path, 300) || new URL(request.url).pathname, JSON.stringify(props), new Date().toISOString()).run();
-    } catch {
-      return json({ error: "store_unavailable" }, 503);
-    }
+  try {
+    await db.prepare("INSERT INTO shipsite_events (id, name, path, props, created_at) VALUES (?, ?, ?, ?, ?)")
+      .bind(eventId(), name, text(data.path, 300) || new URL(request.url).pathname, JSON.stringify(props), new Date().toISOString()).run();
+  } catch {
+    return json({ error: "store_unavailable" }, 503);
   }
   return json({ ok: true });
 }
