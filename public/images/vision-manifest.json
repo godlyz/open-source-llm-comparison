@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T19:11:52.891Z",
+  "assets": {
+    "/images/gpu-server-rack.png": {
+      "path": "/images/gpu-server-rack.png",
+      "width": 1880,
+      "height": 1251,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Close-up of server rack hardware with a foreground blade unit in focus and rows of out-of-focus server units with green status LEDs behind, in teal tones.",
+      "subjectTags": [
+        "server rack",
+        "gpu",
+        "data center",
+        "hardware",
+        "led",
+        "close-up"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-29T19:11:52.891Z",
+      "sourceEtag": "fb05b962cda33a3f1b5de236e6dc28a0"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-29T19:11:52.891Z"
+  }
+}

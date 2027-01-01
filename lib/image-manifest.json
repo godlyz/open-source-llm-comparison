@@ -1,0 +1,38 @@
+{
+  "/images/gpu-server-rack.png": {
+    "width": 1880,
+    "height": 1251,
+    "variants": [
+      {
+        "src": "/images/derived/gpu-server-rack.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/gpu-server-rack.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/gpu-server-rack.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/gpu-server-rack.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/gpu-server-rack.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/gpu-server-rack.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  }
+}

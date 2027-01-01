@@ -1,0 +1,388 @@
+{
+  "title": "Open Source LLM Comparison: Self-Host vs API Cost Calculator",
+  "description": "Cost comparison of self-hosting an open source LLM against proprietary API pricing: GPU hours versus tokens per month, with the break-even point worked out.",
+  "h1": "Self-Host vs API Cost Calculator",
+  "heroText": "This calculator compares the monthly cost of serving an open source model yourself with the monthly bill from a proprietary API, and tells you the token volume at which the two break even. It opens on a worked case, an 8-billion-parameter model on one rented GPU against a hosted flash model; the same sum applies to whatever model, card and price you face. Before you compare cost, check that the models are worth comparing on the [benchmark table](/).",
+  "ctas": [
+    {
+      "label": "Compare the benchmark scores",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "quick-answer",
+      "title": "Which one is cheaper",
+      "body": "An API bills you per token, so a quiet month costs little; your own GPU bills by the hour whether or not anyone sends a request. Low or bursty traffic usually favours the API, and steady high volume favours self-hosting, which is why the answer is a volume rather than a winner.",
+      "items": [
+        {
+          "title": "Choose the API when",
+          "body": "Usage is unpredictable, well below the break-even volume, or needs to scale from zero overnight."
+        },
+        {
+          "title": "Choose self-hosting when",
+          "body": "Traffic is steady, data must stay on your own machines, or your volume is past the break-even point."
+        },
+        {
+          "title": "Do not forget quality",
+          "body": "A cheaper bill means nothing if the self-hosted model fails tasks the API model passes."
+        },
+        {
+          "title": "Keep your scenarios",
+          "body": "Saving a cost scenario to revisit it later is part of the [paid plans](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "cost-table",
+      "title": "Today's unit prices",
+      "body": "Both sides of the calculation start from a published unit price: what a GPU hour rents for, and what a million tokens cost over an API. The figures below were read from each provider's own pricing page on 2026-12-30.",
+      "table": {
+        "caption": "Hourly GPU rental and per-million-token API prices",
+        "columns": [
+          "Side",
+          "Item",
+          "Price",
+          "Source",
+          "Read on"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Self-host",
+              "NVIDIA A10, 24 GB, single-GPU instance",
+              "$1.29 per GPU hour, plus tax",
+              "Lambda",
+              "2026-12-30"
+            ],
+            "status": "working",
+            "recordKey": "lambda-a10",
+            "evidenceRefs": [
+              "ev_131"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://lambda.com/pricing"
+          },
+          {
+            "cells": [
+              "Self-host",
+              "NVIDIA A100 PCIe, 40 GB",
+              "$1.99 per GPU hour, plus tax",
+              "Lambda",
+              "2026-12-30"
+            ],
+            "status": "working",
+            "recordKey": "lambda-a100-40",
+            "evidenceRefs": [
+              "ev_131"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://lambda.com/pricing"
+          },
+          {
+            "cells": [
+              "Self-host",
+              "NVIDIA A6000, 48 GB",
+              "$1.09 per GPU hour, plus tax",
+              "Lambda",
+              "2026-12-30"
+            ],
+            "status": "working",
+            "recordKey": "lambda-a6000",
+            "evidenceRefs": [
+              "ev_131"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://lambda.com/pricing"
+          },
+          {
+            "cells": [
+              "Self-host",
+              "NVIDIA H100 PCIe, 80 GB, single-GPU instance",
+              "$3.79 per GPU hour, plus tax",
+              "Lambda",
+              "2026-12-30"
+            ],
+            "status": "working",
+            "recordKey": "lambda-h100-pcie",
+            "evidenceRefs": [
+              "ev_131"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://lambda.com/pricing"
+          },
+          {
+            "cells": [
+              "Self-host",
+              "NVIDIA GH200, 96 GB",
+              "$2.59 per GPU hour, plus tax",
+              "Lambda",
+              "2026-12-30"
+            ],
+            "status": "working",
+            "recordKey": "lambda-gh200",
+            "evidenceRefs": [
+              "ev_131"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://lambda.com/pricing"
+          },
+          {
+            "cells": [
+              "API",
+              "DeepSeek flash, input, cache miss, peak",
+              "$0.30 per 1M tokens",
+              "DeepSeek",
+              "2026-12-30"
+            ],
+            "status": "working",
+            "recordKey": "ds-flash-in-miss-peak",
+            "evidenceRefs": [
+              "ev_109"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+          },
+          {
+            "cells": [
+              "API",
+              "DeepSeek flash, output, peak",
+              "$1.20 per 1M tokens",
+              "DeepSeek",
+              "2026-12-30"
+            ],
+            "status": "working",
+            "recordKey": "ds-flash-out-peak",
+            "evidenceRefs": [
+              "ev_109"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+          },
+          {
+            "cells": [
+              "API",
+              "DeepSeek flash, input, cache hit, peak",
+              "$0.006 per 1M tokens",
+              "DeepSeek",
+              "2026-12-30"
+            ],
+            "status": "working",
+            "recordKey": "ds-flash-in-hit-peak",
+            "evidenceRefs": [
+              "ev_109"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "break-even",
+      "title": "Break-even, worked",
+      "body": "The break-even point is the monthly GPU bill divided by the API cost of one token. The example below uses the single-GPU A10 and the flash model's peak prices from the table above; every other figure is derived from those.",
+      "steps": [
+        {
+          "title": "Check the model fits the GPU",
+          "body": "Weight memory is roughly parameters times bytes per weight: about 2 bytes at 16-bit, 1 byte at 8-bit and 0.5 at 4-bit, by the [LLM Inference Handbook](https://handbook.modular.com/getting-started/calculating-gpu-memory-for-llms). An 8-billion-parameter model at 16-bit needs about 16 GB for weights, which fits a 24 GB card with room left for the context cache and the serving runtime. VRAM requirements rise with context length and with the number of requests served at once, so leave headroom."
+        },
+        {
+          "title": "Price a month of the GPU",
+          "body": "A month is about 730 hours, so the A10 instance comes to about $942 a month, before tax, power and the time someone spends keeping it running."
+        },
+        {
+          "title": "Blend the API price",
+          "body": "Suppose each request carries three input tokens for every output token. Four million such tokens, three million in and one million out, then cost about $0.525 per million tokens at peak rates with no cache hits."
+        },
+        {
+          "title": "Divide",
+          "body": "About $942 divided by $0.525 puts the break-even near 1.8 billion tokens a month. Below that, the API is cheaper; above it, the GPU is, as long as it can sustain the load."
+        },
+        {
+          "title": "Check throughput and quality",
+          "body": "The volume only counts if one card serves it. Measure the tokens per second your setup really reaches, and confirm on a coding benchmark such as HumanEval that the self-hosted model does the job the API model did."
+        }
+      ]
+    },
+    {
+      "id": "how-to-recompute",
+      "title": "How to recompute",
+      "body": "Unit prices move, so a comparison is only good until one of them changes. Re-running the sum takes a minute once you have the two new numbers.",
+      "steps": [
+        {
+          "title": "Refresh the GPU hour",
+          "body": "Take the current hourly rate from the provider's pricing page for the exact card you would rent, and type it in place of the old one."
+        },
+        {
+          "title": "Refresh the API price",
+          "body": "Take the current input and output prices from the model's own pricing page, using peak rates unless your traffic truly runs off-peak."
+        },
+        {
+          "title": "Keep your traffic estimate honest",
+          "body": "Use last month's real request log rather than a forecast; the split between input and output moves the blended price more than most people expect."
+        },
+        {
+          "title": "Tell us about a stale figure",
+          "body": "If a price in the table above no longer matches the provider's page, [send a correction](/contact/) with the page you read it on."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources",
+      "body": "Each number on this page comes from a page the provider publishes, read on 2026-12-30. The method for size estimates is public too.",
+      "items": [
+        {
+          "title": "Lambda, AI cloud pricing",
+          "body": "Hourly rates for single-GPU instances and VRAM per card, from [Lambda's pricing page](https://lambda.com/pricing)."
+        },
+        {
+          "title": "DeepSeek, Models and Pricing",
+          "body": "Peak and off-peak prices per million tokens, from [DeepSeek's API docs](https://api-docs.deepseek.com/quick_start/pricing)."
+        },
+        {
+          "title": "LLM Inference Handbook",
+          "body": "The memory estimate formula and its overhead term, from [Modular's handbook](https://handbook.modular.com/getting-started/calculating-gpu-memory-for-llms)."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Run your own numbers",
+      "body": "Put in the model, the card and the price you are actually facing, and read off your break-even."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is self-hosting ever cheaper at low usage?",
+      "answer": "Rarely. The GPU bill is fixed by the hour, so at low volume you pay for idle time. Self-hosting at low usage makes sense for data control or offline operation, not for savings."
+    },
+    {
+      "question": "How does quantization change the cost?",
+      "answer": "A 4-bit model uses about a quarter of the weight memory of a 16-bit one, so it fits a cheaper, smaller GPU. The quality and speed of a quantized model differ from the original, so test the exact checkpoint before trusting the saving."
+    },
+    {
+      "question": "What does the calculator leave out?",
+      "answer": "Staff time for setup, monitoring and upgrades, electricity if you own the hardware, storage and network, and any reserved-capacity discount. Rented-GPU prices also exclude sales tax or VAT."
+    },
+    {
+      "question": "Do cache hits and off-peak rates change the result?",
+      "answer": "Yes, in the API's favour. DeepSeek's flash model charges far less for input that repeats a cached prefix, and its peak rates apply to only seven hours on weekdays; the rest of the week is billed at half price. Workloads with long shared prompts shift the break-even upward."
+    },
+    {
+      "question": "How do mixture-of-experts models affect the math?",
+      "answer": "Memory follows the total parameter count, because every weight has to sit on the GPU. Compute and therefore tokens per second follow the active parameters used per token, which is why these models serve faster than their size suggests."
+    },
+    {
+      "question": "Why compare with a cheap API if quality differs?",
+      "answer": "Because cost per solved task, not cost per token, is what you pay. Score both models on a task set you care about, such as HumanEval for code, and divide the price by the share of tasks passed before you compare."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/self-host-vs-api-cost/#webpage",
+        "url": "https://site.example/self-host-vs-api-cost/",
+        "name": "Self-Host vs API Cost Calculator",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Open Source LLM Comparison",
+          "url": "https://site.example/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Open Source LLM Comparison",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cost Calculator",
+            "item": "https://site.example/self-host-vs-api-cost/"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://site.example/self-host-vs-api-cost/#article",
+        "headline": "Self-Host vs API Cost Calculator",
+        "description": "Cost comparison of self-hosting an open source LLM against a proprietary API, with the break-even point worked out.",
+        "author": {
+          "@type": "Organization",
+          "name": "Open Source LLM Comparison",
+          "url": "https://site.example/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Open Source LLM Comparison",
+          "url": "https://site.example/"
+        },
+        "mainEntityOfPage": "https://site.example/self-host-vs-api-cost/#webpage"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/self-host-vs-api-cost/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is self-hosting ever cheaper at low usage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rarely. The GPU bill is fixed by the hour, so at low volume you pay for idle time. Self-hosting at low usage makes sense for data control or offline operation, not for savings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does quantization change the cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A 4-bit model uses about a quarter of the weight memory of a 16-bit one, so it fits a cheaper, smaller GPU. The quality and speed of a quantized model differ from the original, so test the exact checkpoint before trusting the saving."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the calculator leave out?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Staff time for setup, monitoring and upgrades, electricity if you own the hardware, storage and network, and any reserved-capacity discount. Rented-GPU prices also exclude sales tax or VAT."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do cache hits and off-peak rates change the result?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, in the API's favour. DeepSeek's flash model charges far less for input that repeats a cached prefix, and its peak rates apply to only seven hours on weekdays; the rest of the week is billed at half price. Workloads with long shared prompts shift the break-even upward."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do mixture-of-experts models affect the math?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Memory follows the total parameter count, because every weight has to sit on the GPU. Compute and therefore tokens per second follow the active parameters used per token, which is why these models serve faster than their size suggests."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why compare with a cheap API if quality differs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because cost per solved task, not cost per token, is what you pay. Score both models on a task set you care about, such as HumanEval for code, and divide the price by the share of tasks passed before you compare."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

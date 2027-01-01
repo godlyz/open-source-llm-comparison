@@ -1,0 +1,16 @@
+{
+  "name": "Open Source LLM Comparison",
+  "short_name": "Open Source LLM Comparis",
+  "description": "Compare open source LLMs by benchmark, license, VRAM, context and API price. Every number has a source and a verified date.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e7eee6",
+  "theme_color": "#e7eee6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

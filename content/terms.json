@@ -1,0 +1,48 @@
+{
+  "title": "Open Source LLM Comparison: Terms and Cancellation",
+  "description": "The terms for using Open Source LLM Comparison: what the figures are, what the plans include, how to cancel a subscription, and who is responsible for what.",
+  "h1": "Terms and Cancellation",
+  "heroText": "These terms cover the free comparison tables and the paid Pro and Team plans. By using the site you accept them.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "figures",
+      "title": "What the figures are",
+      "body": "The site is an independent reference and is not affiliated with any model's makers.",
+      "items": [
+        {
+          "title": "Sourced and dated",
+          "body": "Each benchmark score, context window, license and price per million tokens is taken from a named source on a stated date. A newer model card can give different values."
+        },
+        {
+          "title": "No promise of performance",
+          "body": "A benchmark score is one test's result. It does not guarantee how a model behaves in your own prompts, hardware or quantization."
+        }
+      ]
+    },
+    {
+      "id": "plans",
+      "title": "Plans and cancellation",
+      "body": "Paid plans are described on the [pricing page](/pricing/).",
+      "items": [
+        {
+          "title": "Your subscription",
+          "body": "A plan runs for the period you paid for and renews at the card's price unless you cancel first."
+        },
+        {
+          "title": "Cancelling",
+          "body": "Cancel from your account page at any time. Access continues to the end of the paid period. Refunds follow the [refund policy](/refund/)."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Fair use",
+      "body": "You may read, quote and link the tables with a credit to the site. You may not resell access to the site, scrape it at a rate that disrupts service, or present its figures as your own measurements. The site may change or stop any part of the service; a paid plan that is withdrawn is refunded for its unused time."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

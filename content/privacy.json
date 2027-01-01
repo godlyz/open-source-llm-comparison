@@ -1,0 +1,46 @@
+{
+  "title": "Open Source LLM Comparison: Privacy Policy",
+  "description": "What Open Source LLM Comparison stores: contact form messages, account details, saved shortlists and cost scenarios, and payment handled by Stripe. No tracking for ads.",
+  "h1": "Privacy Policy",
+  "heroText": "This site reads models, not people. It stores only what is needed to answer a message, keep a paid plan running and save the lists you create.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "stored",
+      "title": "What is stored",
+      "body": "Reading the comparison tables, model cards and the cost calculator needs no account.",
+      "items": [
+        {
+          "title": "Contact messages",
+          "body": "The text you send through the [contact form](/contact/) and the details you put in it. They are kept so the message can be answered."
+        },
+        {
+          "title": "Account and saved work",
+          "body": "If you sign in, your sign-in identifier and the shortlists, cost scenarios and watched models you save."
+        },
+        {
+          "title": "Payments",
+          "body": "Checkout is handled by Stripe. The site receives whether a payment succeeded and which plan it bought, not your card details."
+        },
+        {
+          "title": "Cookies",
+          "body": "A small number of cookies keep you signed in and remember preferences. The [cookie policy](/cookies/) lists them."
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "title": "What is not done",
+      "body": "The site does not sell data, does not show advertising trackers and does not build profiles. Figures such as benchmark scores and context windows come from published sources, not from visitors."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

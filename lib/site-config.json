@@ -1,0 +1,1332 @@
+{
+  "title": "Open Source LLM Comparison",
+  "description": "Compare open source LLMs by benchmark, license, VRAM, context and API price. Every number has a source and a verified date.",
+  "brandName": "Open Source LLM Comparison",
+  "domain": "open-source-llm-comparison.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Open Source LLM Comparison: Sourced, Dated Benchmarks",
+      "description": "Compare open source LLMs on parameters, license, context length and MMLU-Pro. Every figure links to its model card with the date it was checked. Free to read.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Comparison",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:24363b52f56bd0ca6344fef3047df5331155769ece0f8a3ac94ff43b92e901c3",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/self-host-vs-api-cost/",
+      "contentKey": "self_host_vs_api_cost",
+      "title": "Open Source LLM Comparison: Self-Host vs API Cost Calculator",
+      "description": "Cost comparison of self-hosting an open source LLM against proprietary API pricing: GPU hours versus tokens per month, with the break-even point worked out.",
+      "index": true,
+      "canonical": "/self-host-vs-api-cost/",
+      "navLabel": "Cost Calculator",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/self-host-vs-api-cost/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "32251ddc4892ad186e11feb2b045503ce0fd3aafbf1e5f6f5e977a7d75bf9df7",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:04f4dfa03990da24f4904395b0b46066d11e1da78c384c54113c76a6ed4c0021",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Open Source LLM Comparison Pricing",
+      "description": "Pro and Team plans for Open Source LLM Comparison: saved shortlists, cost scenarios and watched models. Monthly or yearly billing, cancel anytime.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "bcf5d893f304589f9509eb8ceef059e26bb94b5174cc8d24e463b0e1475f2b6c",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:1b3c2d40f4e41f33994050a10a9e96ea097fe2f6f27673faed1626ee717260ba",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Open Source LLM Comparison: Contact and Corrections",
+      "description": "Report a wrong benchmark score, context window or price on Open Source LLM Comparison, request a feature or deletion, or ask about a plan. The form keeps your message.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "9ca92f61ab1fd1962a930d99c14acf70ec0304d99fe3740ed26a728f77ff293b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:89b0413c8bbd70ff137b02cf578062805b20ab9d72c9e36f2f9b6d91c89aa30e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Open Source LLM Comparison: Privacy Policy",
+      "description": "What Open Source LLM Comparison stores: contact form messages, account details, saved shortlists and cost scenarios, and payment handled by Stripe. No tracking for ads.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:0d7f9a314504c47a351e4301ad6ef8310c8ddc4d2653d01d324d7940f0e0dae5",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Open Source LLM Comparison: Terms and Cancellation",
+      "description": "The terms for using Open Source LLM Comparison: what the figures are, what the plans include, how to cancel a subscription, and who is responsible for what.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:d736c872642ebdb88ce5925058464bf35704db12c02d8020af5963383a5a7ca6",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Open Source LLM Comparison: Cookie Policy",
+      "description": "Which cookies Open Source LLM Comparison sets: sign-in and preference cookies only. No advertising cookies, no third-party trackers.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Open Source LLM Comparison: Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:f2d49fb8aeda17bb5d4eabef89019eca81d9129928b97e601a393afdb2c6f94e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Open Source LLM Comparison: Refund Policy",
+      "description": "Refunds on Open Source LLM Comparison Pro and Team plans: which payments are given back, how to request one through the contact form, and how cancelling works.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Open Source LLM Comparison: Refund Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:82ac33dfc682d7e2fdf8d0aa0a198509a66a12664a6342a35b6bd3ba2a6aa198",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Comparison",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Cost Calculator",
+      "href": "/self-host-vs-api-cost/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#e7eee6",
+    "surface": "#f9fbf8",
+    "text": "#14201a",
+    "accent": "#1c5e3c",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "tool first on the content edge, sections below in a 7/5 spli",
+    "navigationModel": "header: mark and wordmark left, Comparison, Cost Calculator,",
+    "heroComposition": "one compact title line above the tool, tool filling the rest",
+    "radiusFamily": "10px on controls and cards, 2px on the memory bar",
+    "buttonGeometry": "flat filled rounded rectangle, 48px high, sentence-case verb",
+    "surfaceTreatment": "a surface is its fill one step lighter than the ground; no o",
+    "backgroundTexture": "none; the sage ground is flat",
+    "dataDisplay": "tables with tabular figures, a memory bar drawn beside param",
+    "iconLanguage": "no icon set; only the drawn select arrow and the date stamp",
+    "sectionSequence": [
+      "tool",
+      "short-answer",
+      "how-to-choose",
+      "by-use-case-with-picture",
+      "sources",
+      "closing-back-to-the-tool",
+      "questions"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "rows fade in when the filter changes",
+      "a result figure rises 6px into place"
+    ],
+    "typeScale": 1.5,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 85,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#e7eee6",
+      "surface": "#f9fbf8",
+      "text": "#14201a",
+      "accent": "#1c5e3c",
+      "secondary": "#8a5a00",
+      "gradient": {
+        "angle": 195,
+        "from": "#cfddd2",
+        "to": "#aac3b3"
+      },
+      "font": "'IBM Plex Sans',system-ui,sans-serif",
+      "headingFont": "'Red Hat Display','IBM Plex Sans',system-ui,sans-serif"
+    },
+    "variantDefaults": {
+      "hero": "one compact title line at title size, left on the content ed",
+      "cards": "quiet surface fill, no border, no icon, title then one parag",
+      "faq": "closed questions, one accent chevron, one style site-wide"
+    },
+    "aestheticDirection": "checked model card: sage workbench ground, ink-green text, f",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.2
+      },
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 0.6,
+        "ease": "ease-out"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Every number here was checked this month.",
+      "lede": "Compare three open models on parameters, license, context and MMLU-Pro, each figure linked to its model card and dated."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact title line at title size, left on the content ed"
+        },
+        {
+          "type": "tool",
+          "variant": "the table as the tool: a search field and the memory bar bes",
+          "source": "comparison-table",
+          "mobilePresentation": "cards",
+          "capability": "model-shortlist"
+        },
+        {
+          "type": "prose",
+          "variant": "the short answer set under the tool, one lead line then its",
+          "source": "quick-answer",
+          "emphasis": "lead"
+        },
+        {
+          "type": "steps",
+          "variant": "numbered plainly at text size, the memory-bar rule drawn bes",
+          "source": "how-to-choose"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "one row per hardware: laptop, single GPU, multi-GPU; each ca",
+                  "source": "by-use-case"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "library photograph set to the column, a one-line caption und",
+                  "source": "by-use-case"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "variant": "quiet surface cards: where each figure was read, its date st",
+          "source": "sources"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "closing"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "actions",
+                  "variant": "one accent-filled action whose words are the tool's own verb",
+                  "label": "Filter the table"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "closed questions, one chevron drawn in accent, one style sit"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/self-host-vs-api-cost/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line naming the calculator"
+          },
+          {
+            "type": "tool",
+            "variant": "six inputs in two short rows and one forest Calculate button",
+            "capability": "break-even"
+          },
+          {
+            "type": "prose",
+            "source": "quick-answer",
+            "emphasis": "lead"
+          },
+          {
+            "type": "table",
+            "variant": "the page's only prices: hourly GPU rate and per-million API",
+            "source": "cost-table"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "source": "break-even"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "tool",
+                    "variant": "two fields and the result as a filled memory bar",
+                    "capability": "weight-memory"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "source": "how-to-recompute"
+          },
+          {
+            "type": "cards",
+            "variant": "source cards closed by the ochre date stamp",
+            "source": "sources"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "closing"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "actions",
+                    "label": "Calculate your break-even"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one-line headline and the billing toggle with the saving bes"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "Free card, quieter outline action",
+                    "source": "plans"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "rows grouped under small headings, the Pro column tinted",
+            "source": "compare"
+          },
+          {
+            "type": "prose",
+            "variant": "short trust note with the ochre date stamp",
+            "source": "trust"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line"
+          },
+          {
+            "type": "form",
+            "variant": "the working contact form first: topic select, email, message",
+            "capability": "contact-message",
+            "children": [
+              {
+                "type": "select",
+                "label": "What is this about?",
+                "name": "topic",
+                "required": true,
+                "options": [
+                  "[object Object]",
+                  "[object Object]",
+                  "[object Object]",
+                  "[object Object]"
+                ]
+              },
+              {
+                "type": "input",
+                "label": "Your email",
+                "name": "email",
+                "required": true,
+                "inputType": "email"
+              },
+              {
+                "type": "textarea",
+                "label": "Message",
+                "name": "message",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "source": "other"
+          },
+          {
+            "type": "cards",
+            "source": "cannot"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "model-shortlist",
+      "title": "Filter the comparison table",
+      "summary": "Search and rank the models the comparison section publishes, in the browser.",
+      "operation": "dataset-query",
+      "params": {
+        "source": "comparison-table",
+        "pageSize": 25,
+        "searchColumns": [
+          "0",
+          "1"
+        ]
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Filtering runs in the visitor's browser; nothing is sent.",
+      "inputs": [
+        {
+          "id": "query",
+          "kind": "text",
+          "label": "Filter by model or license",
+          "placeholder": "e.g. Llama, Apache"
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "table",
+          "label": "Matching models with source and checked date"
+        }
+      ],
+      "states": {
+        "idle": "all rows shown with their source links and date stamps",
+        "working": "rows fade as the filter applies",
+        "success": "matching rows stay, a count line says how many of the models match",
+        "error": "a line says the filter could not run and shows the full table",
+        "empty": "a line says no model matches, with a clear-filter link"
+      },
+      "validation": [
+        {
+          "id": "query-max",
+          "rule": "max 80 characters",
+          "message": "Keep the filter under 80 characters."
+        }
+      ],
+      "limits": {
+        "notes": "Static data shipped with the page; no network request."
+      },
+      "telemetry": [
+        "task-start",
+        "task-complete",
+        "model-view"
+      ]
+    },
+    {
+      "id": "break-even",
+      "title": "Self-host vs API break-even",
+      "summary": "From GPU rate, hours and token mix, the token volume at which API spend equals the monthly GPU bill.",
+      "operation": "formula",
+      "params": {
+        "expression": "(gpu_rate * hours_per_month) / ((input_tokens_m * input_rate + output_tokens_m * output_rate) / (input_tokens_m + output_tokens_m))",
+        "precision": 0,
+        "unit": "million tokens a month"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Arithmetic on the visitor's device; nothing leaves the browser.",
+      "inputs": [
+        {
+          "id": "gpu_rate",
+          "kind": "select",
+          "label": "GPU hourly rate",
+          "required": true,
+          "options": [
+            {
+              "value": "1.29",
+              "label": "A10 24GB $1.29/h (Lambda)"
+            },
+            {
+              "value": "1.99",
+              "label": "A100 80GB $1.99/h (Lambda)"
+            },
+            {
+              "value": "3.79",
+              "label": "H100 $3.79/h (Lambda)"
+            }
+          ]
+        },
+        {
+          "id": "hours_per_month",
+          "kind": "number",
+          "label": "Hours a month",
+          "required": true
+        },
+        {
+          "id": "input_tokens_m",
+          "kind": "number",
+          "label": "Input, millions of tokens a month",
+          "required": true
+        },
+        {
+          "id": "input_rate",
+          "kind": "select",
+          "label": "API input price per 1M",
+          "required": true,
+          "options": [
+            {
+              "value": "0.3",
+              "label": "$0.30 / 1M (DeepSeek)"
+            },
+            {
+              "value": "0.15",
+              "label": "$0.15 / 1M (cache-hit blend)"
+            }
+          ]
+        },
+        {
+          "id": "output_tokens_m",
+          "kind": "number",
+          "label": "Output, millions of tokens a month",
+          "required": true
+        },
+        {
+          "id": "output_rate",
+          "kind": "select",
+          "label": "API output price per 1M",
+          "required": true,
+          "options": [
+            {
+              "value": "1.2",
+              "label": "$1.20 / 1M (DeepSeek)"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "value",
+          "label": "Break-even volume (million tokens a month)"
+        }
+      ],
+      "states": {
+        "idle": "preset shown: 730 hours, 3 in / 1 out, about 1,800",
+        "working": "instant",
+        "success": "the break-even volume with the formula beside it",
+        "error": "a message beside the empty field",
+        "empty": "not drawn before a value exists"
+      },
+      "validation": [
+        {
+          "id": "hours-range",
+          "rule": "hours_per_month between 1 and 744",
+          "message": "A month has at most 744 hours."
+        },
+        {
+          "id": "tokens-min",
+          "rule": "input_tokens_m + output_tokens_m 0",
+          "message": "Enter a monthly token volume."
+        }
+      ],
+      "limits": {
+        "notes": "Default 730 × $1.29 ≈ $942; blended ≈ $0.525/1M; about 1,800 million tokens."
+      },
+      "telemetry": [
+        "task-start",
+        "cost-calculate",
+        "task-complete"
+      ]
+    },
+    {
+      "id": "weight-memory",
+      "title": "Weights in memory",
+      "summary": "Parameters × bytes per weight = gigabytes of VRAM just for the weights.",
+      "operation": "formula",
+      "params": {
+        "expression": "params_b * bytes_per_weight",
+        "precision": 0,
+        "unit": "GB"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Runs on the visitor's device.",
+      "inputs": [
+        {
+          "id": "params_b",
+          "kind": "number",
+          "label": "Parameters, billions",
+          "required": true
+        },
+        {
+          "id": "bytes_per_weight",
+          "kind": "select",
+          "label": "Precision",
+          "required": true,
+          "options": [
+            {
+              "value": "2",
+              "label": "16-bit (2 bytes)"
+            },
+            {
+              "value": "1",
+              "label": "8-bit (1 byte)"
+            },
+            {
+              "value": "0.5",
+              "label": "4-bit (0.5 byte)"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "value",
+          "label": "Weights in VRAM (GB)"
+        }
+      ],
+      "states": {
+        "idle": "preset 70 billion at 16-bit",
+        "working": "instant",
+        "success": "140 GB shown as a filled memory bar with the figure",
+        "error": "a message beside the field",
+        "empty": "not drawn"
+      },
+      "validation": [
+        {
+          "id": "params-min",
+          "rule": "params_b 0",
+          "message": "Enter a parameter count."
+        }
+      ],
+      "limits": {
+        "notes": "Weights only; KV cache and overhead are extra."
+      },
+      "telemetry": [
+        "task-start"
+      ]
+    },
+    {
+      "id": "contact-message",
+      "title": "Contact and corrections",
+      "summary": "The contact form tidies the message before it is sent.",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "trim",
+          "collapse-whitespace"
+        ],
+        "sourceInput": "message"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The message is kept so it can be answered; see the privacy page.",
+      "inputs": [
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Message",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "Sent message"
+        }
+      ],
+      "states": {
+        "idle": "form empty, send button not ready",
+        "working": "sending, button shows its wait",
+        "success": "status line says the message was sent",
+        "error": "status line says it failed and to retry",
+        "empty": "not ready look until a message is typed"
+      },
+      "validation": [
+        {
+          "id": "message-min",
+          "rule": "message length at least 10 characters",
+          "message": "Tell us a little more so we can help."
+        }
+      ],
+      "limits": {
+        "notes": "Platform contact form (data-shipsite-contact)."
+      },
+      "telemetry": [
+        "cta-click"
+      ]
+    }
+  ],
+  "toolSpecs": [],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "dataset-query",
+      "formula"
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "be97d1b32966d852453427d2bd835094cd0f91839ec3928be6eb7be7cdb14ea4",
+  "assetPlan": [
+    {
+      "path": "/images/gpu-server-rack.png",
+      "subject": "A single-GPU server in an open rack, cables in view",
+      "purpose": "",
+      "alt": "An open server rack with GPUs and cables in a data centre aisle",
+      "source": "https://images.pexels.com/photos/37730212/pexels-photo-37730212.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/data-center-server-racks-with-active-equipment-37730212/",
+      "license": "pexels-license",
+      "attribution": "panumas nikhomkhai via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "by-use-case",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set to the aside column's width with a sage-tinted overlay at 15% so the photo sits in the palette; caption under it in small ink.",
+      "caption": "The single-GPU and multi-GPU rows describe machines like these: rented by the hour, paid whether or not they are busy."
+    },
+    {
+      "path": "/images/entities/llama-3-3-70b.svg",
+      "subject": "Llama 3.3 70B Instruct",
+      "purpose": "",
+      "alt": "Llama 3.3 70B Instruct",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "llama-3-3-70b",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/deepseek-v3.svg",
+      "subject": "DeepSeek-V3",
+      "purpose": "",
+      "alt": "DeepSeek-V3",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "deepseek-v3",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/phi-3-5-mini.svg",
+      "subject": "Phi-3.5-mini-instruct",
+      "purpose": "",
+      "alt": "Phi-3.5-mini-instruct",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "phi-3-5-mini",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/lambda-a10.svg",
+      "subject": "Self-host",
+      "purpose": "",
+      "alt": "Self-host",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "lambda-a10",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/lambda-a100-40.svg",
+      "subject": "Self-host",
+      "purpose": "",
+      "alt": "Self-host",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "lambda-a100-40",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/lambda-a6000.svg",
+      "subject": "Self-host",
+      "purpose": "",
+      "alt": "Self-host",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "lambda-a6000",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/lambda-h100-pcie.svg",
+      "subject": "Self-host",
+      "purpose": "",
+      "alt": "Self-host",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "lambda-h100-pcie",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/lambda-gh200.svg",
+      "subject": "Self-host",
+      "purpose": "",
+      "alt": "Self-host",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "lambda-gh200",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ds-flash-in-miss-peak.svg",
+      "subject": "API",
+      "purpose": "",
+      "alt": "API",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ds-flash-in-miss-peak",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ds-flash-out-peak.svg",
+      "subject": "API",
+      "purpose": "",
+      "alt": "API",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ds-flash-out-peak",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ds-flash-in-hit-peak.svg",
+      "subject": "API",
+      "purpose": "",
+      "alt": "API",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ds-flash-in-hit-peak",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/usage-per-month.svg",
+      "subject": "Usage per month",
+      "purpose": "",
+      "alt": "Usage per month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Usage per month",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/saved-shortlists.svg",
+      "subject": "Saved shortlists",
+      "purpose": "",
+      "alt": "Saved shortlists",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Saved shortlists",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cost-scenarios.svg",
+      "subject": "Cost scenarios",
+      "purpose": "",
+      "alt": "Cost scenarios",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Cost scenarios",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/watched-models.svg",
+      "subject": "Watched models",
+      "purpose": "",
+      "alt": "Watched models",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Watched models",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/seats.svg",
+      "subject": "Seats",
+      "purpose": "",
+      "alt": "Seats",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Seats",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#e7eee6;--surface:#f9fbf8;--surface-alt:#dbe6d8;--text:#14201a;--accent:#1c5e3c;--on-accent:#ffffff;--secondary:#8a5a00;--line:#14201a;--radius:10px}\nbody{font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--text);background:var(--background)}\nh1,h2,h3{font-family:'Red Hat Display','IBM Plex Sans',sans-serif;letter-spacing:-0.01em;text-wrap:balance}\np{text-wrap:pretty;font-variant-numeric:tabular-nums}\n.ss-checked{color:var(--secondary);font-size:13px;font-variant-numeric:tabular-nums}\n.ss-checked::before{content:\"\";display:inline-block;width:8px;height:8px;background:var(--secondary);margin-right:6px;vertical-align:baseline}\n.ss-mem{height:8px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:middle}\n.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius);font-weight:600}\n.ss-primary:hover{background:#16512f}\n.ss-primary:active{background:#124527}\n.ss-primary[aria-disabled=\"true\"]{background:var(--accent);color:var(--on-accent);opacity:.55}\n.ss-primary:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--text);outline-offset:2px}\nselect,input,textarea{border:1.5px solid var(--text);border-radius:var(--radius);background:var(--surface);color:var(--text)}\nselect:hover,input:hover,textarea:hover{border-color:var(--accent);border-width:2px}\nselect{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--text) 50%),linear-gradient(135deg,var(--text) 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 12px) 55%;background-size:6px 6px;background-repeat:no-repeat}\ntr[data-enter]{animation:ss-row .2s ease-out}\n@keyframes ss-row{from{opacity:0}to{opacity:1}}\n[data-value-enter]{animation:ss-rise .25s ease-out}\n@keyframes ss-rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}\n@media(prefers-reduced-motion:reduce){tr[data-enter],[data-value-enter]{animation:none}}",
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "model-shortlist",
+      "break-even",
+      "weight-memory",
+      "contact-message"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/gpu-server-rack.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Compare",
+      "links": [
+        {
+          "label": "Comparison",
+          "href": "/"
+        },
+        {
+          "label": "Cost Calculator",
+          "href": "/self-host-vs-api-cost/"
+        }
+      ]
+    },
+    {
+      "title": "Plans",
+      "links": [
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Refund Policy",
+          "href": "/refund/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Open Source LLM Comparison is an independent site run by its owner and is not affiliated with any model maker. Figures are read from each model card and pricing page on the date shown; nothing here is benchmarked by us.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  }
+}

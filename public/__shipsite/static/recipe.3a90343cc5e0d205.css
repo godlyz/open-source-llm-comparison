@@ -1,0 +1,20 @@
+:root{--background:#e7eee6;--surface:#f9fbf8;--surface-alt:#dbe6d8;--text:#14201a;--accent:#1c5e3c;--on-accent:#ffffff;--secondary:#8a5a00;--line:#14201a;--radius:10px}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--text);background:var(--background)}
+h1,h2,h3{font-family:'Red Hat Display','IBM Plex Sans',sans-serif;letter-spacing:-0.01em;text-wrap:balance}
+p{text-wrap:pretty;font-variant-numeric:tabular-nums}
+.ss-checked{color:var(--secondary);font-size:13px;font-variant-numeric:tabular-nums}
+.ss-checked::before{content:"";display:inline-block;width:8px;height:8px;background:var(--secondary);margin-right:6px;vertical-align:baseline}
+.ss-mem{height:8px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:middle}
+.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius);font-weight:600}
+.ss-primary:hover{background:#16512f}
+.ss-primary:active{background:#124527}
+.ss-primary[aria-disabled="true"]{background:var(--accent);color:var(--on-accent);opacity:.55}
+.ss-primary:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+select,input,textarea{border:1.5px solid var(--text);border-radius:var(--radius);background:var(--surface);color:var(--text)}
+select:hover,input:hover,textarea:hover{border-color:var(--accent);border-width:2px}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--text) 50%),linear-gradient(135deg,var(--text) 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 12px) 55%;background-size:6px 6px;background-repeat:no-repeat}
+tr[data-enter]{animation:ss-row .2s ease-out}
+@keyframes ss-row{from{opacity:0}to{opacity:1}}
+[data-value-enter]{animation:ss-rise .25s ease-out}
+@keyframes ss-rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){tr[data-enter],[data-value-enter]{animation:none}}
