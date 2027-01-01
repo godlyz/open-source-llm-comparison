@@ -64,6 +64,7 @@ export default function SelfHostVsApiCostPage({ config, content, currentPath, la
           </div>
           {!r.valid ? <p className="lc-error" role="alert" style={{ margin: 0 }}>Enter a GPU rate above zero and at least one token volume to compare.</p> : null}
         </form>
+        </HeroTool>
 
         {content.sections.map((sec) => {
           if (sec.id === "closing") {
