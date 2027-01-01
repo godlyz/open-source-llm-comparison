@@ -51,7 +51,7 @@
               "70B",
               "Llama 3.3 Community License",
               "128K",
-              "65.9",
+              "68.9",
               "2026-12-29"
             ],
             "status": "working",
@@ -173,7 +173,7 @@
   "faq": [
     {
       "question": "Which open source LLM is best overall?",
-      "answer": "No row here wins outright. Llama 3.3 70B leads DeepSeek-V3 on MMLU-Pro by 1.5 points, a gap too small to settle the choice. The machine you can run it on probably will."
+      "answer": "No row here wins outright. Llama 3.3 70B leads DeepSeek-V3 on MMLU-Pro by 4.5 points, a gap too small to settle the choice. The machine you can run it on probably will."
     },
     {
       "question": "Does the table include closed models like GPT-4o or Claude?",
@@ -227,7 +227,7 @@
             "name": "Which open source LLM is best overall?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No row here wins outright. Llama 3.3 70B leads DeepSeek-V3 on MMLU-Pro by 1.5 points, a gap too small to settle the choice. The machine you can run it on probably will."
+              "text": "No row here wins outright. Llama 3.3 70B leads DeepSeek-V3 on MMLU-Pro by 4.5 points, a gap too small to settle the choice. The machine you can run it on probably will."
             }
           },
           {

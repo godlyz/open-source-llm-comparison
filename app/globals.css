@@ -731,7 +731,9 @@ a:hover {
 .lc-row-line { display: contents; }
 .lc-row dd .lc-mem { font-size: 14px; }
 @media (min-width: 900px) { .lc-ledger-controls { grid-template-columns: 2fr 1fr 1fr auto; } .lc-ledger-count { grid-column: auto; padding-bottom: 12px; } }
-.lc-prose { max-width: 78ch; }
+.lc-prose { max-width: 65ch; }
+.lc-copy > p, .lc-copy .lc-steps li { max-width: 65ch; }
+.text-display { font-size: var(--text-display); font-weight: 700; line-height: 1.13; }
 .lc-prose > p, .lc-prose li > div > p { margin: 0 0 14px; }
 .lc-lede { font-size: 19px; line-height: 1.5; }
 .lc-points { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 16px; }
@@ -805,7 +807,7 @@ a:hover {
 .lc-copy + .lc-copy { margin-block-start: var(--ss-section); }
 .lc-page .lc-page-head { display: grid; gap: 12px; padding-block: var(--space-l) var(--space-l); }
 .lc-page .lc-page-head h1 { margin: 0; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; text-wrap: balance; }
-.lc-page .lc-lede { margin: 0; max-width: 78ch; text-wrap: pretty; }
+.lc-page .lc-lede { margin: 0; max-width: 65ch; text-wrap: pretty; }
 
 /* Links inside reading text: underlined, so they never rely on colour. */
 .lc-page :where(p, li, dd, td, th) a,

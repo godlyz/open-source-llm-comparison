@@ -176,8 +176,7 @@
             "observedAt": "2026-12-30",
             "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
           }
-        ],
-        "lastCheckedAt": "2026-12-30"
+        ]
       }
     },
     {
@@ -199,7 +198,7 @@
         },
         {
           "title": "Divide",
-          "body": "About $942 divided by $0.525 puts the break-even near 1.8 billion tokens a month. Below that, the API is cheaper; above it, the GPU is, as long as it can sustain the load."
+          "body": "Divide the GPU bill from the last step by the blended API price from the step before: that division puts the break-even near 1.8 billion tokens a month. Below that, the API is cheaper; above it, the GPU is, as long as it can sustain the load."
         },
         {
           "title": "Check throughput and quality",

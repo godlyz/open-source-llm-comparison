@@ -35,7 +35,6 @@ function PlanCard({ plan, yearly }: { plan: (typeof PLANS)[number]; yearly: bool
       </p>
       <p className="lc-plan-terms">{yearly ? t.billedYearly.replace("{amount}", `$${plan.yearlyTotal}`) : t.monthly}</p>
       <ul className="lc-plan-perks">{plan.perks.map((perk) => <li key={perk}>{perk}</li>)}</ul>
-      <p className="lc-plan-closed">{t.plansNote}</p>
     </article>
   );
 }
@@ -70,6 +69,7 @@ export default function PricingPage({ content, config, currentPath = "/pricing/"
         <div className="lc-plans">
           {PLANS.map((plan) => <PlanCard key={plan.id} plan={plan} yearly={yearly} />)}
         </div>
+        <p className="lc-plan-closed">{t.plansNote}</p>
         {plansCopy ? (
           <ul className="lc-points lc-plan-copy">
             {(plansCopy.items ?? []).map((it) => <li key={it.title}><strong>{it.title}</strong> — <Inline text={it.body} /></li>)}
