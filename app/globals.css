@@ -725,12 +725,13 @@ a:hover {
 .lc-ledger-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: end; }
 .lc-ledger-count { grid-column: 1 / -1; margin: 0; font-size: 15px; color: var(--text-muted); }
 .lc-ledger-count b { color: var(--accent); font-variant-numeric: tabular-nums; }
+.lc-ledger-reset { min-width: 160px; }
 .lc-cell-note { display: block; font-size: 13px; color: var(--text-muted); font-weight: 400; }
 .lc-source { display: inline-block; margin-left: 10px; font-size: 14px; }
 .lc-empty { color: var(--text-muted); padding: 24px 16px; }
 .lc-row-line { display: contents; }
 .lc-row dd .lc-mem { font-size: 14px; }
-@media (min-width: 900px) { .lc-ledger-controls { grid-template-columns: 2fr 1fr 1fr auto; } .lc-ledger-count { grid-column: auto; padding-bottom: 12px; } }
+@media (min-width: 900px) { .lc-ledger-controls { grid-template-columns: 2fr 1fr 1fr minmax(160px, auto); } .lc-ledger-count { grid-column: auto; padding-bottom: 12px; } }
 .lc-prose { max-width: 65ch; }
 .lc-copy > p, .lc-copy .lc-steps li { max-width: 65ch; }
 .text-display { font-size: var(--text-display); font-weight: 700; line-height: 1.13; }

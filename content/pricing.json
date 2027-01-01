@@ -40,6 +40,7 @@
       "body": "These are the only differences between Pro and Team.",
       "table": {
         "caption": "Plan limits",
+        "lastCheckedAt": "2026-12-29",
         "columns": [
           "Pro",
           "Team"
