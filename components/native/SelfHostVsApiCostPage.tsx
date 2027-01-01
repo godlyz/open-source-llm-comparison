@@ -5,7 +5,7 @@ import Link from "next/link";
 import type { SiteConfig } from "@/lib/site-config";
 import type { PageContent } from "@/lib/content";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
-import { Section, Faq } from "@/components/Layout";
+import { HeroTool, Section, Faq } from "@/components/Layout";
 import { Inline, LedgerBits } from "./LedgerBits";
 
 type Props = { config: SiteConfig; content: PageContent; currentPath?: string; language?: string };
@@ -40,11 +40,8 @@ export default function SelfHostVsApiCostPage({ config, content, currentPath, la
       <a className="ss-skip" href="#main">Skip to content</a>
       <SiteHeader config={config} currentPath={currentPath} language={language} />
       <main id="main" className="lc-page">
-        <h1 className="text-display">{content.h1}</h1>
-        <p className="lc-plan-closed">The table and the calculator are free; a paid plan only adds saved shortlists, cost scenarios and watched models.</p>
-        <p className="lc-lede lc-prose"><Inline text={content.heroText} /></p>
-
-        <form className="lc-calc" id="cost-calculator" data-tool="break-even" data-capability="break-even" data-operation="formula" data-state={ran ? (r.valid ? "success" : "error") : "idle"} onSubmit={(e) => { e.preventDefault(); setRan(true); }} aria-label="Break-even calculator">
+        <HeroTool id="cost-calculator" title={content.h1} intro={<><p className="lc-lede lc-prose"><Inline text={content.heroText} /></p><p className="lc-plan-closed">The table and the calculator are free; a paid plan only adds saved shortlists, cost scenarios and watched models.</p></>}>
+          <form className="lc-calc" data-tool="break-even" data-capability="break-even" data-operation="formula" data-state={ran ? (r.valid ? "success" : "error") : "idle"} onSubmit={(e) => { e.preventDefault(); setRan(true); }} aria-label="Break-even calculator">
           <button type="submit" className="lc-btn ss-primary" data-jtbd-action="calculate" data-testid="break-even-run" style={{ justifySelf: "start" }}>Compare monthly costs</button>
           <div className="lc-calc-fields">
             <label>GPU hourly rate (USD)<input className="lc-input" id="gpu_rate" name="gpu_rate" type="number" inputMode="decimal" min="0" step="0.01" value={v.gpu_rate} onChange={set("gpu_rate")} /></label>
