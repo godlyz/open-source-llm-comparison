@@ -14,7 +14,7 @@
     {
       "id": "quick-answer",
       "title": "The short answer",
-      "body": "No single model wins every job, so the useful question is which one fits your hardware, license needs and workload. These three cover most projects today. Where the figures come from is explained in [About Open Source LLM Comparison](/about/).",
+      "body": "No single model wins every job, so the useful question is which one fits your hardware, license needs and workload. These three cover most projects today. For a ranked, sourced walkthrough of the whole field, read our [best open source LLM guide](/best-open-source-llm/), and where the figures come from is explained in [About Open Source LLM Comparison](/about/).",
       "items": [
         {
           "title": "Highest score on this page",
