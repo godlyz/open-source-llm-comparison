@@ -8,6 +8,7 @@
 import "./frame.css";
 import "./globals.css";
 import { SiteEvents } from "@/components/SiteEvents";
+import { ProductionAnalyticsTags } from "@/lib/production-analytics-tags";
 import assets from "../lib/static-assets.json";
 
 // The prebuild names only local files that exist. Next's own app/icon and
@@ -35,6 +36,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <>
       <SiteEvents />
+      {/* Production-only third-party tag loaders (GTM), site-owned, mounted once. */}
+      <ProductionAnalyticsTags />
       {children}
     </>
   );
