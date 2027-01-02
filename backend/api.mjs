@@ -61,9 +61,11 @@ async function events(request, env) {
   const data = await readJson(request);
   const name = data ? text(data.name, 80) : "";
   if (!name || RESERVED.test(name)) return json({ error: "validation_error" }, 400);
-  const db = env.EVENTS_DB;
-  // No event store bound (local smoke runtime): analytics is fire-and-forget,
-  // so acknowledge without storing rather than error the page's beacon.
+  // Prefer the dedicated event store binding; the platform may bind the
+  // isolated event store as DB instead, so fall back to it when EVENTS_DB
+  // is unset. With neither bound (local smoke runtime) analytics stays
+  // fire-and-forget: acknowledge without storing rather than error the beacon.
+  const db = env.EVENTS_DB ?? env.DB;
   if (!db) return json({ ok: true });
   const props = data.props && typeof data.props === "object" ? { ...data.props } : {};
   delete props.sid;
