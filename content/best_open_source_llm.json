@@ -1,0 +1,305 @@
+{
+  "title": "Best Open Source LLM: Sourced, Dated Benchmark Ranking",
+  "description": "Which open source LLM is best? A ranked guide to Llama 3.3 70B, DeepSeek-V3 and Phi-3.5-mini using benchmark, license and deployment figures from their model cards, each with its source and the date it was checked. Free to read.",
+  "h1": "Best Open Source LLM",
+  "heroText": "Visitors searching for the best open source LLM usually want a straight answer with evidence behind it. This page ranks the current mainstream open-source models using the same benchmark, license and deployment data that powers the [homepage comparison table](/): the MMLU-Pro score each model maker publishes on its own model card, the license attached to the weights, and the memory the model needs to run. Every figure carries its primary source and the date it was checked, so the ranking here can be quoted into a design doc without a footnote hunt.",
+  "ctas": [
+    {
+      "label": "Open the comparison table",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Run the cost calculator",
+      "href": "/self-host-vs-api-cost/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quick-answer",
+      "title": "The short answer",
+      "body": "On the benchmark figures this site tracks, Llama 3.3 70B posts the highest MMLU-Pro score at 68.9, DeepSeek-V3 comes second at 64.4, and Phi-3.5-mini third at 47.9. All three scores were read from the model makers' own Hugging Face model cards and checked on 2026-12-29. No single model wins every job, though: the score gap between first and second is 4.5 points, small enough that your hardware and license needs usually settle the choice instead. Where every number comes from is set out in [About Open Source LLM Comparison](/about/), and the filterable table behind this ranking is on the [homepage](/).",
+      "items": [
+        {
+          "title": "1. Llama 3.3 70B Instruct — best overall score",
+          "body": "A dense 70-billion-parameter model with a 128K context, under the Llama 3.3 Community License. Its model card reports MMLU-Pro at 68.9, the best figure in this ranking (checked 2026-12-29). It needs roughly 140 GB of memory before any room for context, so it belongs on a well-provisioned GPU server."
+        },
+        {
+          "title": "2. DeepSeek-V3 — near-parity on less compute per token",
+          "body": "A mixture-of-experts model with 671B total parameters, of which 37B are active per token, and a 128K context under the DeepSeek license. Its model card reports MMLU-Pro at 64.4 (checked 2026-12-29). The active-parameter count keeps its serving cost per token below what the total size suggests, but every weight still has to sit in memory, so it wants a multi-GPU machine."
+        },
+        {
+          "title": "3. Phi-3.5-mini-instruct — best small open source LLM",
+          "body": "3.8B parameters under the MIT license with a 128K context. Its model card reports MMLU-Pro at 47.9 (checked 2026-12-29) — well behind the two above on knowledge benchmarks, but it runs without a dedicated GPU, which makes it the easiest model here to ship inside a product."
+        }
+      ]
+    },
+    {
+      "id": "benchmark",
+      "title": "The open source llm benchmark behind this ranking",
+      "body": "The ranking uses MMLU-Pro, a harder, reasoning-oriented version of the MMLU knowledge test, because it is the benchmark the model makers themselves publish on their cards and the one this site's table already tracks. This site does not run models or produce its own scores: the number you see is the number the source stands behind, read from each vendor's model card on the date shown. A figure without a source link is not published at all — that is the site-wide rule stated in the [editorial policy](/about/). The full table below carries the source and check date for every cell.",
+      "table": {
+        "caption": "Open source LLM benchmark figures behind the ranking, checked 29 Dec 2026",
+        "columns": [
+          "Model",
+          "Parameters",
+          "License",
+          "Context",
+          "MMLU-Pro",
+          "Checked"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Llama 3.3 70B Instruct",
+              "70B",
+              "Llama 3.3 Community License",
+              "128K",
+              "68.9",
+              "2026-12-29"
+            ],
+            "status": "working",
+            "recordKey": "llama-3-3-70b",
+            "evidenceRefs": [
+              "ev_154",
+              "ev_159"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
+          },
+          {
+            "cells": [
+              "DeepSeek-V3",
+              "671B total, 37B active",
+              "DeepSeek license",
+              "128K",
+              "64.4",
+              "2026-12-29"
+            ],
+            "status": "working",
+            "recordKey": "deepseek-v3",
+            "evidenceRefs": [
+              "ev_156",
+              "ev_160"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V3"
+          },
+          {
+            "cells": [
+              "Phi-3.5-mini-instruct",
+              "3.8B",
+              "MIT",
+              "128K",
+              "47.9",
+              "2026-12-29"
+            ],
+            "status": "working",
+            "recordKey": "phi-3-5-mini",
+            "evidenceRefs": [
+              "ev_157",
+              "ev_158"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "leaderboard",
+      "title": "Is there an open source llm leaderboard?",
+      "body": "Several exist — community and research efforts evaluate many models under one harness and publish the results as a public leaderboard. This page is deliberately not one of them, and the difference matters. An open source llm leaderboard re-runs models itself, so its ordering reflects one evaluation setup. This ranking orders models by the scores their makers publish, per the site's sourcing policy, which makes the order traceable but also editorial: the same three models can rank differently on an independent leaderboard that runs its own evaluation harness.",
+      "items": [
+        {
+          "title": "Scores are reported, not re-run",
+          "body": "Every score on this page is quoted from the model card the maker stands behind. That is why a model can score differently on a leaderboard that uses a different prompt format or harness, and why the source link next to each figure is where a disagreement should be checked."
+        },
+        {
+          "title": "The order is a starting point, not a verdict",
+          "body": "A 4.5-point MMLU-Pro gap between first and second rarely shows up in a real application. Treat the ranking as a shortlist builder, then test the finalists on your own prompts before committing."
+        },
+        {
+          "title": "How to verify the order yourself",
+          "body": "Each row in the benchmark table above links to its model card, and the [homepage comparison table](/) lets you pick candidates, filter by use case or VRAM, and export the comparison with the source and last-checked information intact, so anyone reading your notes later can retrace the figures."
+        }
+      ]
+    },
+    {
+      "id": "licenses",
+      "title": "Check the license before you commit",
+      "body": "Benchmark order means nothing if the license forbids what you plan to do. The three ranked models span the two license styles you will meet: Phi-3.5-mini is MIT, about the most permissive terms in open source, while Llama 3.3 70B and DeepSeek-V3 carry community-style licenses with their own conditions, so read the terms attached to the weights before you ship. Other current mainstream open-weight models sit across the same spectrum — DeepSeek-R1 and Phi-4 under MIT, Qwen3 and Mixtral 8x7B under Apache 2.0 — all read from the open-LLM release list this site harvests on 2026-12-29 ([source](https://en.wikipedia.org/wiki/List_of_large_language_models)). License terms move with releases, so the dates matter as much as the names."
+    },
+    {
+      "id": "deployment",
+      "title": "Deployment: the hardware decides the winner",
+      "body": "At 16-bit precision a model needs roughly 2 bytes of memory per parameter, the estimate the [cost calculator page](/self-host-vs-api-cost/) uses throughout. That single rule reshuffles this ranking the moment you name a machine. A 70B model wants about 140 GB before any room for context, so Llama 3.3 70B needs a multi-GPU server or a large single-GPU node. DeepSeek-V3 is larger still in memory terms — every one of its 671B weights has to sit on the device — even though only 37B are active per token, which is what keeps its tokens-per-second respectable. Phi-3.5-mini, at 3.8B, fits in well under 8 GB for weights and runs on hardware with no dedicated GPU at all. If the question becomes whether self-hosting your chosen model beats calling an API at your monthly volume, the [self-host vs API cost calculator](/self-host-vs-api-cost/) works out the break-even point with the formulas shown."
+    },
+    {
+      "id": "how-to-choose",
+      "title": "How to pick yours",
+      "body": "The ranking gives you an order; these three checks turn it into a decision.",
+      "steps": [
+        {
+          "title": "Start from the machine you can run",
+          "body": "Apply the 2-bytes-per-parameter rule to your memory budget. If it rules out the top two, Phi-3.5-mini is the best open source LLM for your hardware, not a consolation pick."
+        },
+        {
+          "title": "Read the license next",
+          "body": "MIT and Apache 2.0 let you bundle a model with few conditions; community licenses add limits worth reading in full. The license column in the benchmark table is the short version, the source link is the long one."
+        },
+        {
+          "title": "Let the benchmark filter, then test yourself",
+          "body": "Use MMLU-Pro to build the shortlist, then run your own prompts against the finalists. A knowledge benchmark cannot measure how a model behaves in your application."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Where the numbers come from",
+      "body": "Every figure on this page follows the site's sourcing policy: a public primary source, linked where the figure appears, with the date it was last checked. Benchmark scores, parameter counts, licenses and context lengths come from each vendor's Hugging Face model card, checked 2026-12-29. License entries for models outside the ranked three come from the open-LLM release list this site harvests, read on 2026-12-29. The comparison data is re-checked monthly, and each figure's date moves when the figure does, so a conclusion written today can be re-verified the day it matters.",
+      "items": [
+        {
+          "title": "Meta, Llama 3.3 70B Instruct model card",
+          "body": "Parameters, license, context and the 68.9 MMLU-Pro figure, from [Meta's model card](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct), checked 2026-12-29."
+        },
+        {
+          "title": "DeepSeek, DeepSeek-V3 model card",
+          "body": "671B total / 37B active parameters, license, context and the 64.4 MMLU-Pro figure, from [DeepSeek's model card](https://huggingface.co/deepseek-ai/DeepSeek-V3), checked 2026-12-29."
+        },
+        {
+          "title": "Microsoft, Phi-3.5-mini-instruct model card",
+          "body": "3.8B parameters, MIT license, context and the 47.9 MMLU-Pro figure, from [Microsoft's model card](https://huggingface.co/microsoft/Phi-3.5-mini-instruct), checked 2026-12-29."
+        },
+        {
+          "title": "Open-LLM release list (license landscape)",
+          "body": "MIT and Apache 2.0 license entries for DeepSeek-R1, Phi-4, Qwen3 and Mixtral 8x7B, from the [harvested release list](https://en.wikipedia.org/wiki/List_of_large_language_models), read 2026-12-29."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Compare the full table",
+      "body": "This ranking covers the three mainstream models with complete sourced benchmark, license and deployment data. For the filterable, exportable version — and to watch for changes — open the [homepage comparison table](/), and price your choice with the [cost calculator](/self-host-vs-api-cost/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the best open source LLM right now?",
+      "answer": "On the sourced benchmark figures this site tracks, Llama 3.3 70B leads with a published MMLU-Pro score of 68.9, checked against Meta's model card on 2026-12-29. DeepSeek-V3 is 4.5 points behind at 64.4, and Phi-3.5-mini posts 47.9. The right pick still depends on the hardware you can run and the license terms you can accept, which is why the ranking is a shortlist builder rather than a single winner."
+    },
+    {
+      "question": "Why does this ranking only include three models?",
+      "answer": "Because a fourth entry would need a sourced MMLU-Pro figure, a license and deployment data from a primary source, and the site's policy is that a figure without a source link is not published. Other current models appear in the license landscape with their license and check date; if their benchmark figures are added to the comparison data, the ranking grows with them."
+    },
+    {
+      "question": "Which is the best small open source LLM?",
+      "answer": "Phi-3.5-mini-instruct is the strongest small model in this ranking: 3.8B parameters under the MIT license with a 128K context and a published MMLU-Pro score of 47.9, checked on Microsoft's model card on 2026-12-29. It runs without a dedicated GPU, which the larger ranked models cannot do."
+    },
+    {
+      "question": "Does an independent leaderboard agree with this order?",
+      "answer": "Not necessarily. This page orders models by the scores their makers publish; an open source llm leaderboard that re-runs models under one harness can produce a different order. Both views are useful — the sourced figures tell you what the vendor stands behind, the leaderboard tells you how the models scored side by side. If a figure here disagrees with its source, the contact page takes corrections."
+    },
+    {
+      "question": "How current are these figures?",
+      "answer": "The comparison data is re-checked monthly, and every figure carries its own last-checked date — 2026-12-29 for the benchmark table on this page. If a model has released a new version since that date, the table may not reflect it yet; the source links are where to check."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/best-open-source-llm/#webpage",
+        "url": "https://site.example/best-open-source-llm/",
+        "name": "Best Open Source LLM: Sourced, Dated Benchmark Ranking",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Open Source LLM Comparison",
+          "url": "https://site.example/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Open Source LLM Comparison",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Best Open Source LLM",
+            "item": "https://site.example/best-open-source-llm/"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://site.example/best-open-source-llm/#article",
+        "headline": "Best Open Source LLM",
+        "description": "A ranked guide to the best open source LLM using sourced, dated benchmark, license and deployment figures from the model makers' own model cards.",
+        "author": {
+          "@type": "Organization",
+          "name": "Open Source LLM Comparison",
+          "url": "https://site.example/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Open Source LLM Comparison",
+          "url": "https://site.example/"
+        },
+        "mainEntityOfPage": "https://site.example/best-open-source-llm/#webpage"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/best-open-source-llm/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the best open source LLM right now?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On the sourced benchmark figures this site tracks, Llama 3.3 70B leads with a published MMLU-Pro score of 68.9, checked against Meta's model card on 2026-12-29. DeepSeek-V3 is 4.5 points behind at 64.4, and Phi-3.5-mini posts 47.9. The right pick still depends on the hardware you can run and the license terms you can accept, which is why the ranking is a shortlist builder rather than a single winner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does this ranking only include three models?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because a fourth entry would need a sourced MMLU-Pro figure, a license and deployment data from a primary source, and the site's policy is that a figure without a source link is not published. Other current models appear in the license landscape with their license and check date; if their benchmark figures are added to the comparison data, the ranking grows with them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which is the best small open source LLM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Phi-3.5-mini-instruct is the strongest small model in this ranking: 3.8B parameters under the MIT license with a 128K context and a published MMLU-Pro score of 47.9, checked on Microsoft's model card on 2026-12-29. It runs without a dedicated GPU, which the larger ranked models cannot do."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does an independent leaderboard agree with this order?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. This page orders models by the scores their makers publish; an open source llm leaderboard that re-runs models under one harness can produce a different order. Both views are useful — the sourced figures tell you what the vendor stands behind, the leaderboard tells you how the models scored side by side. If a figure here disagrees with its source, the contact page takes corrections."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How current are these figures?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The comparison data is re-checked monthly, and every figure carries its own last-checked date — 2026-12-29 for the benchmark table on this page. If a model has released a new version since that date, the table may not reflect it yet; the source links are where to check."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
