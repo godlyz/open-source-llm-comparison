@@ -249,6 +249,18 @@
       "navLabel": "About",
       "lastModified": "2027-01-01",
       "canonical": "/about/"
+    },
+    {
+      "path": "/best-open-source-llm/",
+      "contentKey": "best_open_source_llm",
+      "role": "guide",
+      "title": "Best Open Source LLM: Sourced, Dated Benchmark Ranking",
+      "description": "Which open source LLM is best? A ranked guide to Llama 3.3 70B, DeepSeek-V3 and Phi-3.5-mini using benchmark, license and deployment figures from their model cards, each with its source and the date it was checked. Free to read.",
+      "index": true,
+      "navLabel": "Best Open Source LLM Guide",
+      "lastModified": "2026-12-29",
+      "canonical": "/best-open-source-llm/",
+      "routeArchetype": "article_guide"
     }
   ],
   "nav": [
